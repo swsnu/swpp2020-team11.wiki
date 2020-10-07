@@ -19,20 +19,20 @@ Actor: Those who want to use the main features of ‘ASAP GO’ service but not 
 Precondition: 
 1. User does not have an account yet 
 2. User is in the Login/Sign up screen 
-3. clicks one of the red, green, yellow, login, sign up button.
+3. User clicks one of the red, green, yellow, login, sign up button.
 
 Scenario:
-1. User clicks the ‘sign up’ button at the bottom of log-in page.
-2. User is redirected to the sign up page.
-3. User is redirected to a sign-up form page and asked to fill in a form with necessary login credentials.
-4. User clicks ‘create account’ to create a new account.
+1. User clicks the ‘Sign up’ button at the bottom of log-in page.
+2. The user is redirected to the sign up page.
+3. The user is redirected to a sign-up form page and asked to fill in a form with necessary login credentials.
+4. The user clicks ‘create account’ to create a new account.
 5. If the given input is valid, redirects the user to the login page, and creates a new account.
 
 Exceptions:
 1. User exits without finishing the process
     - Don't save information in DB
 2. Input nickname, birthday, email, phone number is not valid
-    - show invalid message for each item
+    - Show invalid message for each item
 
 Acceptance Test:
 1. Given that the user has provided satisfactory login credentials (i.e. proper id and password)
@@ -49,9 +49,9 @@ Precondition:
 Scenario:
 1. User clicks the ‘sign up’ button at the bottom of log-in page.
 2. User is redirected to the sign up page.
-3. User clicks on one of the social media icons (facebook, twitter, instagram).
-4. System delivers agreement form of providing necessary informations.
-5. User agrees.
+3. User clicks on one of the social media icons (Facebook, Twitter, Instagram).
+4. System delivers agreement form of providing necessary information.
+5. User agrees the form.
 6. System redirects user to the login page, and creates a new account.
 
 Exceptions:
