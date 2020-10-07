@@ -7,8 +7,9 @@ ASAP GO is a service for these people: workers with unplanned day off, students 
 
 ## Competitive Landscape
 ### EarthRoulette
-EarthRoulette is a site that randomly suggest city to trip and show specific trip plans. Some people or group register their package. Then The Site gives some information about package and user can make a reservation. But ASAP GO is specialized in the function of a Custom plan. An algorithm calculate and predict preference and Find a best plan for a customer. and the most important feature is that if user just click a button, system automatically reserve every thing And user can start trip right now
+EarthRoulette is a site that randomly suggest city to trip and show specific trip plans. Some people or group register their package. Then the site gives some information about package and user can make a reservation. But ASAP GO is specialized in the function of a Custom plan. An algorithm calculate and predict preference and Find a best plan for a customer. and the most important feature is that if user just click a button, system automatically reserve every thing and user can start trip right now
 ### Triple
+Triple is a app that suggest tourist attractions and restaurants in the city which the users select. In addition, users can see other's trip plans and the cheapest accommodations for the trip. And, the user can make a group for going on a trip together and share the plans made by group members! If users add places in their plan, they can see locations of each place and distance between places. In short, Triple help us to make effective trips that save money and time.
 
 ## User Stories
 
