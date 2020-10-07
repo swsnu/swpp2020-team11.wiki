@@ -7,7 +7,7 @@ ASAP GO is a service for these people: workers with unplanned day off, students 
 
 ## Competitive Landscape
 ### EarthRoulette
-
+내꺼
 ### Triple
 
 ## User Stories
