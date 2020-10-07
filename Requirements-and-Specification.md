@@ -13,7 +13,7 @@ ASAP GO is a service for these people: workers with unplanned day off, students 
 ## User Stories
 Story 1
 
-<code>Feature: Sign up</code>
+### <code>Feature: Sign up</code>
 
 Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
 
