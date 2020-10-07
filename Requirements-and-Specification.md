@@ -1,9 +1,14 @@
 #ASAP GO (Team11)
 ## Project Abstraction
+What is trip? It is an exit from our daily routine. We can get out of here without any plan; only determination is needed. Such dreams come sudden and also vanish sudden. Your half day off is too short to think of all the details for it! Just press the button, then we will do the rest of it. Even including where to go and how to pay.
 
 ## Customer
+ASAP GO is a service for these people: workers with unplanned day off, students who had just taken their exam, couples who only need new place to pay time with, and ANY people who want to escape from here ASAP.
 
 ## Competitive Landscape
+### EarthRoulette
+
+### Triple
 
 ## User Stories
 Story 1
