@@ -30,22 +30,19 @@ Scenario:
 5. If the given input is valid, redirects user to the login page, and creates a new account.
 
 Exceptions:
-
 1. User exits without finishing the process
     - Don't save information in DB
-
 2. Input nickname, birthday, email, phone number is not valid
     - show invalid message for each item
 
 Acceptance Test:
-
 1. Given that the user has provided satisfactory login credentials (i.e. proper id and password)
 2. When the user clicks on create account button
 3. Then the system should create a new user entry in the database associated with the login credentials provided
 
 Story 2
 
-<code>Feature: Sign up by social media account</code>
+### <code>Feature: Sign up by social media account</code>
 
 Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
 
@@ -73,7 +70,7 @@ Acceptance Test:
 4. Then the system should create a new user entry in the database associated with the login credentials provided
 
 Story 3
-<code>Feature: Log in</code>
+### <code>Feature: Log in</code>
 
 Actor: Those who want to use the main features of 'ASAP GO' service
 
@@ -104,8 +101,10 @@ Acceptance Test:
 
 Story 4
 
-<code>Feature: Check/Modify personal information</code>
+### <code>Feature: Check/Modify personal information</code>
+
 Actor: Those who want to check and modify wrong personal information
+
 Precondition: 
 1. User had logged in
 
@@ -134,7 +133,7 @@ Acceptance Test:
 
 Story 5
 
-Feature: See Suggested places
+### <code>Feature: See Suggested places</code>
 Actor: Those who want to see their Suggested places.
 Precondition: 
 1. User had logged in 
@@ -154,8 +153,10 @@ Acceptance Test:
 1. Checks whether systems lists every stored places & memo.
 
 Story 6
-<code>Feature: Create Suggested places</code>
+### <code>Feature: Create Suggested places</code>
+
 Actor: Those who want to create their suggested places.
+
 precondition:  
 1. User had logged in
 2. is in a page shows list of suggested place
@@ -183,8 +184,10 @@ Acceptance Test:
 
 Story 7
 
-<code>Feature: Modify Suggested Place </code>
+### <code>Feature: Modify Suggested Place </code>
+
 Actor: Those who want to modify suggested place 
+
 Precondition: 
 1. User had logged in
 2. is in a page check list of suggested place
@@ -204,7 +207,6 @@ Scenario:
 Exceptions:
 1. User exits without clicking the save button
     - don't save changes in DB.
-
 2. Map API is temporarily unavailable
     - alert message "API is unavailable".
 
@@ -212,11 +214,13 @@ Acceptance Test:
 
 Story 8
 
-<code>Feature: Travel Recommendation</code>
+### <code>Feature: Travel Recommendation</code>
 
 Actor: A person who wants to get recommendation for a travel destination
+
 Precondition: 
 1. User is logged in.
+
 Scenario :
 1. User clicks on one of the red, yellow, and green buttons on the Main Page.
 2. System redirects the user to the page containing the recommendation information.
@@ -236,7 +240,7 @@ Acceptance Test:
 
 Story 9
 
-<code> Feature: Accept Recommendation </code>
+### <code> Feature: Accept Recommendation </code>
 
 Actor: A person who likes recommended plan 
 
@@ -257,7 +261,7 @@ Acceptance Test:
 
 Story 10
 
-<code>Feature: Deny Recommendation</code>
+### <code>Feature: Deny Recommendation</code>
 
 Actor: A person who dislikes recommended plan
 
@@ -275,7 +279,7 @@ Exceptions:
 
 Story 11
 
-<code>Feature: See the user’s trip history</code>
+### <code>Feature: See the user’s trip history</code>
 
 Actor: User who want to see their trip histories.
 
@@ -301,7 +305,7 @@ Acceptance test:
 
 Story 12
 
-<code>Feature: Review each place after trip</code>
+### <code>Feature: Review each place after trip</code>
 
 Actor: People who want to inform managers of their satisfaction about their recommendations.
 
@@ -318,7 +322,6 @@ Scenario
 Exception:
 1. The user doesn't answer the five-star rate form.
     - System shows alert message “Please fill in the form”.
-
 2. User exits without finishing the process
     - Don't save changes in DB.
 
