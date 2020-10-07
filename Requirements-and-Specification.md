@@ -26,7 +26,7 @@ Scenario:
 2. User is redirected to the sign up page.
 3. User is redirected to a sign-up form page and asked to fill in a form with necessary login credentials.
 4. User clicks ‘create account’ to create a new account.
-5. If the given input is valid, redirects user to the login page, and creates a new account.
+5. If the given input is valid, redirects the user to the login page, and creates a new account.
 
 Exceptions:
 1. User exits without finishing the process
