@@ -11,9 +11,8 @@ ASAP GO is a service for these people: workers with unplanned day off, students 
 ### Triple
 
 ## User Stories
-Story 1
 
-### <code>Feature: Sign up</code>
+### <code>Story 1: Sign up</code>
 
 Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
 
@@ -40,9 +39,7 @@ Acceptance Test:
 2. When the user clicks on create account button
 3. Then the system should create a new user entry in the database associated with the login credentials provided
 
-Story 2
-
-### <code>Feature: Sign up by social media account</code>
+### <code>Story 2: Sign up by social media account</code>
 
 Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
 
@@ -69,8 +66,7 @@ Acceptance Test:
 3. Then the system should create a new user entry in the database associated with the login credentials provided
 4. Then the system should create a new user entry in the database associated with the login credentials provided
 
-Story 3
-### <code>Feature: Log in</code>
+### <code>Story 3: Log in</code>
 
 Actor: Those who want to use the main features of 'ASAP GO' service
 
@@ -99,9 +95,7 @@ Acceptance Test:
 1. The user has provided valid id and password.
 2. Then the system should show appropriate signed in pages for users.
 
-Story 4
-
-### <code>Feature: Check/Modify personal information</code>
+### <code>Story 4: Check/Modify personal information</code>
 
 Actor: Those who want to check and modify wrong personal information
 
@@ -131,10 +125,10 @@ Acceptance Test:
 3. Checks whether system updates information only when user pressed Save button.
 4. Checks whether system blocks inappropriate access to Personal Information section.
 
-Story 5
 
-### <code>Feature: See Suggested places</code>
+### <code>Story 5: See Suggested places</code>
 Actor: Those who want to see their Suggested places.
+
 Precondition: 
 1. User had logged in 
 2. is in the Main Page
@@ -152,8 +146,7 @@ Exception:
 Acceptance Test:
 1. Checks whether systems lists every stored places & memo.
 
-Story 6
-### <code>Feature: Create Suggested places</code>
+### <code>Story 6: Create Suggested places</code>
 
 Actor: Those who want to create their suggested places.
 
@@ -182,9 +175,7 @@ Acceptance Test:
 3. Checks whether system updates information only when user pressed Save button.
 4. Checks whether system blocks inappropriate access to Suggested Places section.
 
-Story 7
-
-### <code>Feature: Modify Suggested Place </code>
+### <code>Story 7: Modify Suggested Place </code>
 
 Actor: Those who want to modify suggested place 
 
@@ -212,9 +203,7 @@ Exceptions:
 
 Acceptance Test:
 
-Story 8
-
-### <code>Feature: Travel Recommendation</code>
+### <code>Story 8: Travel Recommendation</code>
 
 Actor: A person who wants to get recommendation for a travel destination
 
@@ -238,9 +227,7 @@ Exceptions:
 
 Acceptance Test:
 
-Story 9
-
-### <code> Feature: Accept Recommendation </code>
+### <code>Story 9: Accept Recommendation </code>
 
 Actor: A person who likes recommended plan 
 
@@ -259,9 +246,8 @@ Exceptions:
 Acceptance Test:
 1. Check Every Reservations are succeeded
 
-Story 10
 
-### <code>Feature: Deny Recommendation</code>
+### <code>Story 10: Deny Recommendation</code>
 
 Actor: A person who dislikes recommended plan
 
@@ -277,9 +263,7 @@ Exceptions:
 1. There is no reason.
     -alert "please write the reason for denying"
 
-Story 11
-
-### <code>Feature: See the user’s trip history</code>
+### <code>Story 11: See the user’s trip history</code>
 
 Actor: User who want to see their trip histories.
 
@@ -303,9 +287,7 @@ Acceptance test:
 3. The list is sorted by date of the trip.
 4. Can see places and information of the specific trip.
 
-Story 12
-
-### <code>Feature: Review each place after trip</code>
+### <code>Story 12: Review each place after trip</code>
 
 Actor: People who want to inform managers of their satisfaction about their recommendations.
 
