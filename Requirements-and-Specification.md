@@ -18,7 +18,7 @@ Actor: Those who want to use the main features of ‘ASAP GO’ service but not 
 
 Precondition: 
 1. User does not have an account yet 
-2. is in the Login/Sign up screen 
+2. User is in the Login/Sign up screen 
 3. clicks one of the red, green, yellow, login, sign up button.
 
 Scenario:
