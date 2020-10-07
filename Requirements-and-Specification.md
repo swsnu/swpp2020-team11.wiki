@@ -203,6 +203,9 @@ Exceptions:
     - alert message "API is unavailable".
 
 Acceptance Test:
+1. check buttons are activated only for not accepted place.
+2. Can see information of the recommendation
+3. Changes are stored in DB.
 
 ### <code>Story 8: Travel Recommendation</code>
 
@@ -227,6 +230,9 @@ Exceptions:
     - Do nothing, but suggested plan is already saved 
 
 Acceptance Test:
+1. check recommendation is valid
+(check location is right, time consumption is right, and price is right).
+2. Can show information of the specific trip.
 
 ### <code>Story 9: Accept Recommendation </code>
 
@@ -259,6 +265,10 @@ Scenario:
 1. User checks the result and click the deny button.
 2. Redirect to the page asking reason for denying the recommendation.
 3. The user write the reason for the deny and click the submit button.
+
+Acceptance Test:
+1. Check Reason for deny is stored in DB.
+2. Check Recommended plan is stored in DB.
 
 Exceptions:
 1. There is no reason.
