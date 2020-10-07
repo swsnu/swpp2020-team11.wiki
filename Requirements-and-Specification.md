@@ -1,6 +1,6 @@
 # ASAP GO (Team11)
 ## Project Abstraction
-What is trip? It is an exit from our daily routine. We can get out of here without any plan; only determination is needed. Such dreams come sudden and also vanish sudden. Your half day off is too short to think of all the details for it! Just press the button, then we will do the rest of it. Even including where to go and how to pay.
+What is trip? It is an exit from our daily routine. And If you just click a button, you can do that. ASAP GO is a Travel Recommendation service. It will Find a best plan based on a customer's personality and features of locations or activities. customer can get very limited information like pictures, keywords and total price. if customer wants to go, every preparation will be done automatically. And customer can start a trip right that moment
 
 ## Customer
 ASAP GO is a service for these people: workers with unplanned day off, students who had just taken their exam, couples who only need new place to pay time with, and ANY people who want to escape from here ASAP.
