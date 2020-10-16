@@ -44,33 +44,7 @@ Acceptance Test:
 1. Checks if input is invalid, not be stored and send alert.
 2. Checks if input is valid, stored correctly.
 
-### <code>Story 2: Sign up by social media account</code> - Sprint 2
-
-Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
-
-Precondition: 
-1. User has one of social media account
-
-Scenario:
-1. User clicks the ‘sign up’ button at the bottom of log-in page.
-2. User is redirected to the sign up page.
-3. User clicks on one of the social media icons (Facebook, Twitter, Instagram).
-4. System delivers agreement form of providing necessary information.
-5. User agrees the form.
-6. System redirects user to the login page, and creates a new account.
-
-Exceptions:
-1. The provided social login credentials are already linked to another account
-    - Show alert message "Already occupied account"
-2. User exits without finishing the process
-    - Don't save information in DB
-
-Acceptance Test:
-1. Given that the user has provided satisfactory social media account
-2. When the user clicks on social media icon
-3. Then the system should create a new user entry in the database associated with the login credentials provided
-
-### <code>Story 3: Log in</code> - Sprint2
+### <code>Story 2: Log in</code> - Sprint2
 
 Actor: Those who want to use the main features of 'ASAP GO' service
 
@@ -99,7 +73,7 @@ Acceptance Test:
 1. The user has provided valid id and password.
 2. Then the system should show appropriate signed in pages for users.
 
-### <code>Story 4: Check/Modify personal information</code> - Sprint 2
+### <code>Story 3: Check/Modify personal information</code> - Sprint 4
 
 Actor: Those who want to check and modify wrong personal information
 
@@ -130,7 +104,7 @@ Acceptance Test:
 4. Checks whether system blocks inappropriate access to Personal Information section.
 
 
-### <code>Story 5: See Suggested places</code> - Sprint 3
+### <code>Story 4: See Suggested places</code> - Sprint 3
 Actor: Those who want to see their Suggested places.
 
 Precondition: 
@@ -150,7 +124,7 @@ Exception:
 Acceptance Test:
 1. Checks whether systems lists every stored places & memo.
 
-### <code>Story 6: Create Suggested places</code> - Sprint 3
+### <code>Story 5: Create Suggested places</code> - Sprint 3
 
 Actor: Those who want to create their suggested places.
 
@@ -179,7 +153,7 @@ Acceptance Test:
 3. Checks whether system updates information only when user pressed Save button.
 4. Checks whether system blocks inappropriate access to Suggested Places section.
 
-### <code>Story 7: Modify Suggested Place </code> - Sprint 3
+### <code>Story 6: Modify Suggested Place </code> - Sprint 4
 
 Actor: Those who want to modify suggested place 
 
@@ -210,7 +184,7 @@ Acceptance Test:
 2. Can see information of the recommendation
 3. Changes are stored in DB.
 
-### <code>Story 8: Travel Recommendation</code> - Sprint 3
+### <code>Story 7: Travel Recommendation</code> - Sprint 3
 
 Actor: A person who wants to get recommendation for a travel destination
 
@@ -237,7 +211,7 @@ Acceptance Test:
 (check location is right, time consumption is right, and price is right).
 2. Can show information of the specific trip.
 
-### <code>Story 9: Accept Recommendation </code> - Sprint 3
+### <code>Story 8: Accept Recommendation </code> - Sprint 3
 
 Actor: A person who likes recommended plan 
 
@@ -257,7 +231,7 @@ Acceptance Test:
 1. Check Every Reservations are succeeded
 
 
-### <code>Story 10: Deny Recommendation</code> - Sprint 3
+### <code>Story 9: Deny Recommendation</code> - Sprint 4
 
 Actor: A person who dislikes recommended plan
 
@@ -277,7 +251,7 @@ Acceptance Test:
 1. Check Reason for deny is stored in DB.
 2. Check Recommended plan is stored in DB.
 
-### <code>Story 11: See the user’s trip history</code> - Sprint 2
+### <code>Story 10: See the user’s trip history</code> - Sprint 2
 
 Actor: User who want to see their trip histories.
 
@@ -301,7 +275,7 @@ Acceptance test:
 3. The list is sorted by date of the trip.
 4. Can see places and information of the specific trip.
 
-### <code>Story 12: Review each place after trip</code> - Sprint 2
+### <code>Story 11: Review each place after trip</code> - Sprint 2
 
 Actor: People who want to inform managers of their satisfaction about their recommendations.
 
