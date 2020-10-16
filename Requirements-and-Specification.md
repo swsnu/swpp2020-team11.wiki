@@ -328,6 +328,6 @@ Acceptance test:
 1. After submit, the user can see the review by clicking the specific place.
 2. The managers can see the user’s review in their management page.
 
-
+## User Interface Specification
 ![KakaoTalk_20201016_204808716](https://user-images.githubusercontent.com/49562343/96255205-79cdd680-0ff1-11eb-900e-a4e23a4cfd75.jpg)
 
