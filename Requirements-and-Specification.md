@@ -30,10 +30,9 @@ Precondition:
 
 Scenario:
 1. User clicks the ‘Sign up’ button at the bottom of log-in page.
-2. The user is redirected to the sign up page.
-3. The user is redirected to a sign-up form page and asked to fill in a form with necessary login credentials.
-4. The user clicks ‘create account’ to create a new account.
-5. If the given input is valid, redirects the user to the login page, and creates a new account.
+2. The user is redirected to a sign-up form page and asked to fill in a form with necessary login credentials.
+3. The user clicks ‘create account’ to create a new account.
+4. If the given input is valid, redirects the user to the login page, and creates a new account.
 
 Exceptions:
 1. User exits without finishing the process
@@ -42,11 +41,10 @@ Exceptions:
     - Show invalid message for each item
 
 Acceptance Test:
-1. Given that the user has provided satisfactory login credentials (i.e. proper id and password)
-2. When the user clicks on create account button
-3. Then the system should create a new user entry in the database associated with the login credentials provided
+1. Checks if input is invalid, not be stored and send alert.
+2. Checks if input is valid, stored correctly.
 
-### <code>Story 2: Sign up by social media account</code>
+### <code>Story 2: Sign up by social media account</code> - Sprint 2
 
 Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
 
@@ -71,9 +69,8 @@ Acceptance Test:
 1. Given that the user has provided satisfactory social media account
 2. When the user clicks on social media icon
 3. Then the system should create a new user entry in the database associated with the login credentials provided
-4. Then the system should create a new user entry in the database associated with the login credentials provided
 
-### <code>Story 3: Log in</code>
+### <code>Story 3: Log in</code> - Sprint2
 
 Actor: Those who want to use the main features of 'ASAP GO' service
 
@@ -102,7 +99,7 @@ Acceptance Test:
 1. The user has provided valid id and password.
 2. Then the system should show appropriate signed in pages for users.
 
-### <code>Story 4: Check/Modify personal information</code>
+### <code>Story 4: Check/Modify personal information</code> - Sprint 2
 
 Actor: Those who want to check and modify wrong personal information
 
@@ -133,7 +130,7 @@ Acceptance Test:
 4. Checks whether system blocks inappropriate access to Personal Information section.
 
 
-### <code>Story 5: See Suggested places</code>
+### <code>Story 5: See Suggested places</code> - Sprint 3
 Actor: Those who want to see their Suggested places.
 
 Precondition: 
@@ -153,11 +150,11 @@ Exception:
 Acceptance Test:
 1. Checks whether systems lists every stored places & memo.
 
-### <code>Story 6: Create Suggested places</code>
+### <code>Story 6: Create Suggested places</code> - Sprint 3
 
 Actor: Those who want to create their suggested places.
 
-precondition:  
+Precondition:  
 1. User had logged in
 2. is in a page shows list of suggested place
 
@@ -182,7 +179,7 @@ Acceptance Test:
 3. Checks whether system updates information only when user pressed Save button.
 4. Checks whether system blocks inappropriate access to Suggested Places section.
 
-### <code>Story 7: Modify Suggested Place </code>
+### <code>Story 7: Modify Suggested Place </code> - Sprint 3
 
 Actor: Those who want to modify suggested place 
 
@@ -213,7 +210,7 @@ Acceptance Test:
 2. Can see information of the recommendation
 3. Changes are stored in DB.
 
-### <code>Story 8: Travel Recommendation</code>
+### <code>Story 8: Travel Recommendation</code> - Sprint 3
 
 Actor: A person who wants to get recommendation for a travel destination
 
@@ -240,7 +237,7 @@ Acceptance Test:
 (check location is right, time consumption is right, and price is right).
 2. Can show information of the specific trip.
 
-### <code>Story 9: Accept Recommendation </code>
+### <code>Story 9: Accept Recommendation </code> - Sprint 3
 
 Actor: A person who likes recommended plan 
 
@@ -260,7 +257,7 @@ Acceptance Test:
 1. Check Every Reservations are succeeded
 
 
-### <code>Story 10: Deny Recommendation</code>
+### <code>Story 10: Deny Recommendation</code> - Sprint 3
 
 Actor: A person who dislikes recommended plan
 
@@ -272,15 +269,15 @@ Scenario:
 2. Redirect to the page asking reason for denying the recommendation.
 3. The user write the reason for the deny and click the submit button.
 
-Acceptance Test:
-1. Check Reason for deny is stored in DB.
-2. Check Recommended plan is stored in DB.
-
 Exceptions:
 1. There is no reason.
     -alert "please write the reason for denying"
 
-### <code>Story 11: See the user’s trip history</code>
+Acceptance Test:
+1. Check Reason for deny is stored in DB.
+2. Check Recommended plan is stored in DB.
+
+### <code>Story 11: See the user’s trip history</code> - Sprint 2
 
 Actor: User who want to see their trip histories.
 
@@ -304,7 +301,7 @@ Acceptance test:
 3. The list is sorted by date of the trip.
 4. Can see places and information of the specific trip.
 
-### <code>Story 12: Review each place after trip</code>
+### <code>Story 12: Review each place after trip</code> - Sprint 2
 
 Actor: People who want to inform managers of their satisfaction about their recommendations.
 
