@@ -329,4 +329,5 @@ Acceptance test:
 2. The managers can see the user’s review in their management page.
 
 
-![텍스트](https://ibb.co/Bst2zW4 “Demo”)
+![KakaoTalk_20201016_204808716](https://user-images.githubusercontent.com/49562343/96255205-79cdd680-0ff1-11eb-900e-a4e23a4cfd75.jpg)
+
