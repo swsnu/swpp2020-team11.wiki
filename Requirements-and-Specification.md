@@ -327,3 +327,6 @@ Exception:
 Acceptance test:
 1. After submit, the user can see the review by clicking the specific place.
 2. The managers can see the user’s review in their management page.
+
+
+![텍스트](https://ibb.co/Bst2zW4 “Demo”)
