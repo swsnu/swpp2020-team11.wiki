@@ -19,7 +19,7 @@ The users using these services should compare between many options and select so
 
 ## User Stories
 
-### <code>Story 1: Sign up</code>
+### <code>Story 1: Sign up</code> - Sprint 2
 
 Actor: Those who want to use the main features of ‘ASAP GO’ service but not signed up yet.
 
