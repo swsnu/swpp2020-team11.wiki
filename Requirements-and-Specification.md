@@ -50,7 +50,7 @@ Actor: Those who want to use the main features of 'ASAP GO' service
 
 Precondition: 
 1. User has signed up before but has not logged in yet 
-2. is in the Login/Sign up screen
+2. Is in the Login/Sign up screen
 
 Scenario:
 1. When the user enters the website and redirects to the login page.
@@ -109,7 +109,7 @@ Actor: Those who want to see their Suggested places.
 
 Precondition: 
 1. User had logged in 
-2. is in the Main Page
+2. Is in the Main Page
 
 Scenario:
 1. User presses Config button on the right upper end of the page.
@@ -130,7 +130,7 @@ Actor: Those who want to create their suggested places.
 
 Precondition:  
 1. User had logged in
-2. is in a page shows a list of suggested place
+2. Is in a page shows a list of suggested place
 
 Scenario:
 1. User presses + button at the bottom of the list.
