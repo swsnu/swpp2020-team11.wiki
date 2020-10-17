@@ -159,7 +159,7 @@ Actor: Those who want to modify suggested place
 
 Precondition: 
 1. User had logged in
-2. is in a page checklist of suggested place
+2. Is in a page checklist of suggested place
 3. User had suggested place not approved yet
 
 Scenario:
@@ -167,11 +167,11 @@ Scenario:
 2. System redirected to Place Suggestion edit page
 3. System calls stored place information and prints each of it as default in the input section. 
 (fields are picture, address, title, tag, and a brief explanation about the place )
-4. if the user modifies the address, the user can choose a place in a map API 
-5. if the user modify pictures, the user will select in a new window to select a picture in local storage 
-6. if the user wants to modify, the User can modify the title, tag, and brief explanation about the place
-7. user click save button on the bottom. modified information is saved and redirects to suggested place list page
-8. system shows suggested place list including modified place 
+4. If the user modifies the address, the user can choose a place in a map API 
+5. If the user modify pictures, the user will select in a new window to select a picture in local storage 
+6. If the user wants to modify, the User can modify the title, tag, and brief explanation about the place
+7. User click save button on the bottom. modified information is saved and redirects to suggested place list page
+8. System shows suggested place list including modified place 
 
 Exceptions:
 1. User exits without clicking the save button
@@ -180,7 +180,7 @@ Exceptions:
     - alert message "API is unavailable".
 
 Acceptance Test:
-1. check buttons are activated only for not accepted places.
+1. Check buttons are activated only for not accepted places.
 2. Can see the information on the recommendation
 3. Changes are stored in DB.
 
@@ -207,7 +207,7 @@ Exceptions:
     - Do nothing, but suggested plan is already saved 
 
 Acceptance Test:
-1. check recommendation is valid
+1. Check recommendation is valid
 (check location is right, time consumption is right, and the price is right).
 2. Can show information on the specific trip.
 
