@@ -300,5 +300,5 @@ Acceptance test:
 2. The managers can see the user’s review on their management page.
 
 ## User Interface Specification
-![KakaoTalk_20201016_204808716](https://user-images.githubusercontent.com/49562343/96255205-79cdd680-0ff1-11eb-900e-a4e23a4cfd75.jpg)
+![ui-specification_v2 (1)](https://user-images.githubusercontent.com/26518231/96329653-25c30080-108a-11eb-9a92-5bd1df2439c9.jpeg)
 
