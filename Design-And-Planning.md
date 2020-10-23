@@ -1,7 +1,7 @@
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 # E-R Diagram
-![E-R Diagram](https://user-images.githubusercontent.com/26518231/97005780-e1e46580-1579-11eb-956a-877bd4ae4c7f.jpg)
+![E-R Diagram](https://user-images.githubusercontent.com/26518231/97006006-2a038800-157a-11eb-98bb-01a3a7cbfb4c.jpg)
 # View
 ## Main Page
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
