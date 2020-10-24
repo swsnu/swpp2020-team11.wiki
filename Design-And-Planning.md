@@ -11,17 +11,17 @@
 # API
  Model | API | GET | POST | PUT | DELETE 
  --- | --- | --- | --- | --- | ---
- **User** |user/login |X|Log in user|X|X
- &nbsp; | user/logout | Log out user|X|X|X
- &nbsp; | user/personality | X | Set item of personality | X | X
+ **User** |user/login/ |X|Log in user|X|X
+ &nbsp; | user/logout/ | Log out user|X|X|X
+ &nbsp; | user/personality/ | X | Set item of personality | X | X
  &nbsp; | user/ | Get Logged-in state | Create new user|x|x
  **Plan** | plan/ |Get item of Suggested Plan|x|x|x
- &nbsp; | plan/reservation | Get item of information about taxi reservation|X|X|X
- &nbsp; | plan/history | Get item list of plan history |X|X|X
+ &nbsp; | plan/reservation/ | Get item of information about taxi reservation|X|X|X
+ &nbsp; | plan/history/ | Get item list of plan history |X|X|X
  **Review** | review/ | Get item list of review | Create New item for Review |X|X
- &nbsp; |review/:id|Get item of Review|X|X|X
+ &nbsp; |review/:id/|Get item of Review|X|X|X
  **Suggestion** |suggest/|Get item list of suggestion history|Create New item of suggestion|X|X
- &nbsp; |suggest/:id|Get item of Suggest|X|Update item of suggestion|X
+ &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
 
 # View
 ## Main Page
