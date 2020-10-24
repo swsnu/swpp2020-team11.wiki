@@ -11,7 +11,8 @@
 # API
  Model | API | GET | POST | PUT | DELETE 
  --- | --- | --- | --- | --- | ---
- **USER** |x|x|x|x|x
+ **User** |user/login|x|Log in user|x|x
+ |user/logout|Log out user|x|x|x
  **Suggestion** |x|x|x|x|x
  **Review** |x|x|x|x|x
  **User_Personality** |x|x|x|x|x
