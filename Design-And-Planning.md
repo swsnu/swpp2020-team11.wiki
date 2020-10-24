@@ -12,7 +12,7 @@
  Model | API | GET | POST | PUT | DELETE 
  --- | --- | --- | --- | --- | ---
  **User** |user/login|x|Log in user|x|x
- |user/logout|Log out user|x|x|x
+ | user/logout | Log out user|x|x|x
  **Suggestion** |x|x|x|x|x
  **Review** |x|x|x|x|x
  **User_Personality** |x|x|x|x|x
