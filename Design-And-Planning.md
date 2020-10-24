@@ -4,6 +4,8 @@
 ![E-R Diagram](https://user-images.githubusercontent.com/26518231/97006006-2a038800-157a-11eb-98bb-01a3a7cbfb4c.jpg)
 # Table Relation
 ![model_relations](https://user-images.githubusercontent.com/26518231/97079373-537deb80-162e-11eb-829f-7b66ed2cdd44.jpg)
+# Edit Components
+![frontend-components](https://user-images.githubusercontent.com/26518231/97084248-c13b0f00-1650-11eb-8219-2ae14fe6592c.jpg)
 # View
 ## Main Page
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
