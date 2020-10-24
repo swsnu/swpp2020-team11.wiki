@@ -3,7 +3,7 @@
 # E-R Diagram
 ![E-R Diagram](https://user-images.githubusercontent.com/26518231/97088128-c8224b80-1669-11eb-9026-7b49d823c7c7.jpg)
 # Table Relation
-![model_relations](https://user-images.githubusercontent.com/26518231/97079373-537deb80-162e-11eb-829f-7b66ed2cdd44.jpg)
+![model_relations](https://user-images.githubusercontent.com/26518231/97088453-ea1ccd80-166b-11eb-9671-749a0235947c.jpg)
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
 # Front End Components Relation
