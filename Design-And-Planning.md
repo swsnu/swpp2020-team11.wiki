@@ -5,7 +5,7 @@
 # Table Relation
 ![model_relations](https://user-images.githubusercontent.com/26518231/97079373-537deb80-162e-11eb-829f-7b66ed2cdd44.jpg)
 # Front End Components
-![frontend-components](https://user-images.githubusercontent.com/26518231/97084248-c13b0f00-1650-11eb-8219-2ae14fe6592c.jpg)
+![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
 # View
 ## Main Page
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
