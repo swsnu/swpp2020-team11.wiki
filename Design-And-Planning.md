@@ -13,8 +13,8 @@
  --- | --- | --- | --- | --- | ---
  **User** |user/login |X|Log in user|X|X
  &nbsp; | user/logout | Log out user|X|X|X
- &nbsp; | user/personality | Get item of Personality | X | update item for Personality | X
- &nbsp; | user/ | Get Logged-in state|Create new user|x|x
+ &nbsp; | user/personality | Get item of Personality | X | X | X
+ &nbsp; | user/ | Get Logged-in state | Create new user|x|x
  **Plan** | plan/ |Get item of Suggested Plan|x|x|x
  &nbsp; | plan/reservation | Get item of information about taxi reservation|X|X|X
  &nbsp; | plan/history | Get item list of plan history |X|X|X
