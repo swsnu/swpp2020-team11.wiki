@@ -10,11 +10,12 @@
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 # API
  Model | API | GET | POST | PUT | DELETE 
- **USER** |||||
- **Suggestion** |||||
- **Review** |||||
- **User_Personality** |||||
- **Plan** |||||
+ --- | --- | --- | --- | --- | ---
+ **USER** |x|x|x|x|x
+ **Suggestion** |x|x|x|x|x
+ **Review** |x|x|x|x|x
+ **User_Personality** |x|x|x|x|x
+ **Plan** |x|x|x|x|x
 
 
 # View
