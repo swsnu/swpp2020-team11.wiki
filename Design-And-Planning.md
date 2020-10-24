@@ -1,7 +1,7 @@
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 # E-R Diagram
-![E-R Diagram](https://user-images.githubusercontent.com/26518231/97088073-7b3e7500-1669-11eb-8604-cee7155bbbdc.jpg)
+![E-R Diagram](https://user-images.githubusercontent.com/26518231/97088128-c8224b80-1669-11eb-9026-7b49d823c7c7.jpg)
 # Table Relation
 ![model_relations](https://user-images.githubusercontent.com/26518231/97079373-537deb80-162e-11eb-829f-7b66ed2cdd44.jpg)
 # Front End Components
