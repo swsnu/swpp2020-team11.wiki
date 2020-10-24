@@ -6,6 +6,7 @@
 ![model_relations](https://user-images.githubusercontent.com/26518231/97079373-537deb80-162e-11eb-829f-7b66ed2cdd44.jpg)
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
+# Front End Components Relation
 # View
 ## Main Page
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
