@@ -14,7 +14,7 @@ we are basically plan recommend system. so mainly we have User, Plan, Place, Tax
 # Table Schema
 ![model_relations](https://user-images.githubusercontent.com/26518231/97088576-c27a3500-166c-11eb-80fd-8d8e96caf983.jpg)
 
-Rectangles stand for table schema. attributes wrapped by brace mean many-to-many relationship. connected by two direction edges with corresponding attributes. one direction edge represents a foreign key.
+Rectangles stand for table schema. attributes wrapped by brace mean many-to-many relationship. connected by two direction edges with corresponding attributes. one direction edge represents a foreign key. 
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
