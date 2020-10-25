@@ -57,7 +57,7 @@
 
 # Planning
 ## Implementation Plan
-![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97106917-bc856200-1707-11eb-88e0-23e12d10022a.jpg)
+![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97113300-b6ee4300-172c-11eb-8490-f54d9883747c.jpg)
  Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
  --- | --- | --- | --- | --- | --- | ---
  **Main** | go to suggested plan page with head count | 1 | 60 | 2 | &nbsp; | &nbsp;
