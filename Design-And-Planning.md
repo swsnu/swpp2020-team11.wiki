@@ -58,6 +58,23 @@
 # Planning
 ## Implementation Plan
 ![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97106917-bc856200-1707-11eb-88e0-23e12d10022a.jpg)
+ Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
+ --- | --- | --- | --- | --- | --- | ---
+ **Main** | go to suggested plan page with head count | 1 | 60 | 2 | &nbsp; | &nbsp;
+ **Sign Up** | sign up and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
+ **Sign In** | sign in/out and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
+ **Personality Check** | personality check and submit | 1 | 60 | 3 | &nbsp; | &nbsp;
+ &nbsp; | Personality check using ML | 4 | 240 | 4 | &nbsp; | using ml api
+ **Suggested Plan** | Calculate preference for place | 3 | 180 | 4 | &nbsp; | set proper weight in rule base
+&nbsp; | find a best plan using algorithm | 5 | 240 | 5 | &nbsp; | implement graph traverse algorithm in c, and deploy to lambda
+&nbsp; | show proper information | 1 | 60 | 2 | &nbsp; | &nbsp;
+&nbsp; | make an reservation | 1 | 60 | 3 | &nbsp; | &nbsp;
+ **History** | go to review page | 1 | 60 | 3 | &nbsp; | &nbsp;
+ **Review** | Create review and go to history page | 1 | 60 | 3 | &nbsp; | using google map api
+ **Accumulate Place** | Create/modify suggestion and suggest list | 1 | 60 | 3 | &nbsp; | using google map api
+ &nbsp; | Data Crawling from instagram | 5 | 480 | 5 | &nbsp; | using airflow, instagram crawling
+ **Deployment** | Set Gunicorn and nginx | 3 | 120 | 5 | &nbsp; | using gunicorn, nginx with aws
+
 ## Testing Plan
 ### Unit Testing
 ### Functional Testing
