@@ -4,8 +4,18 @@
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 # E-R Diagram
 ![E-R Diagram](https://user-images.githubusercontent.com/26518231/97088128-c8224b80-1669-11eb-9026-7b49d823c7c7.jpg)
-# Table Relation
+
+Rectangles with title stand for entity set. attributes are listed inside rectangles, attributes wrapped by brace mean multi value attribute and indented attributes mean constitute attribute.
+rhombuses stand for relationship set. Rectangles without title and connected with relationship set means additional attribute for expressed that relationship set. 
+triangle with isa text means "is a" relation for example Half Day Off table inherit plan table. 
+
+we are basically plan recommend system. so mainly we have User, Plan, Place, Taxi entity. to find a best plan for customer we use information about personality for customer and features for place. we will get place data from instagram. so we additionally need Instagram and Hash tag information. Although we offer only one type of trip, half day off. but we choose "is a" relation for scalability. If we want to add more type of trip we just add one more entity related with plan entity. rhombuses express every relationship between entities.
+
+# Table Schema
 ![model_relations](https://user-images.githubusercontent.com/26518231/97088576-c27a3500-166c-11eb-80fd-8d8e96caf983.jpg)
+
+Rectangles stand for table schema. attributes wrapped by brace mean many-to-many relationship. connected by two direction edges with corresponding attributes. one direction edge represents a foreign key.
+
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
 # Front End Components Relation
