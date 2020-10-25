@@ -26,27 +26,27 @@
  &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
 
 # View
-## Main Page
+## Main Page ('/')
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
-## Main Page Detail
+## Main Page Detail ('/')
 ![main_page_detail](https://user-images.githubusercontent.com/26518231/96969125-ee05fe00-154c-11eb-831b-0443059ef1d7.jpg)
-## Sign Up Page
+## Sign Up Page ('/sign_up')
 ![sign_up_page](https://user-images.githubusercontent.com/26518231/96969330-4dfca480-154d-11eb-9aa0-b1efcdbd00d8.jpg)
-## Personality Check
+## Personality Check ('/personality_check')
 ![personality_check](https://user-images.githubusercontent.com/26518231/96969479-8a300500-154d-11eb-9781-90f4d418292f.jpg)
-## Sign In Page
+## Sign In Page('/sign_in')
 ![sign_in_page](https://user-images.githubusercontent.com/26518231/96969695-b186d200-154d-11eb-84cd-81b44e5129d6.jpg)
-## History List Page
-![history_page](https://user-images.githubusercontent.com/26518231/96970241-56a1aa80-154e-11eb-8352-56336ca2c395.jpg)
-## Review Page
-![review_page](https://user-images.githubusercontent.com/26518231/96970233-53a6ba00-154e-11eb-89fd-811623682c9f.jpg)
-## Suggestion List Page
-![suggestion_list_page](https://user-images.githubusercontent.com/26518231/96970245-57d2d780-154e-11eb-98d9-9a7a0d4734a6.jpg)
-## Create Suggestion Page
-![create_suggestion_page](https://user-images.githubusercontent.com/26518231/96970246-586b6e00-154e-11eb-9514-057e5f59d638.jpg)
-## Modify Suggestion Page
-![suggestion_modify_view](https://user-images.githubusercontent.com/26518231/96970338-7df87780-154e-11eb-86fa-b61599b96220.jpg)
-## Suggested Plan Page
+## Suggested Plan Page ('/plan')
 ![do_you_want_to_go_view](https://user-images.githubusercontent.com/26518231/96970256-5acdc800-154e-11eb-9ef4-e12cb6f1935f.jpg)
-## Reservation Information Page
+## Reservation Information Page ('/plan/reservation')
 ![taxi_information_view](https://user-images.githubusercontent.com/26518231/96970351-851f8580-154e-11eb-88be-553ccd86688c.jpg)
+## History List Page ('/plan/history')
+![history_page](https://user-images.githubusercontent.com/26518231/96970241-56a1aa80-154e-11eb-8352-56336ca2c395.jpg)
+## Review Page ('/review')
+![review_page](https://user-images.githubusercontent.com/26518231/96970233-53a6ba00-154e-11eb-89fd-811623682c9f.jpg)
+## Suggestion List Page ('/suggest')
+![suggestion_list_page](https://user-images.githubusercontent.com/26518231/96970245-57d2d780-154e-11eb-98d9-9a7a0d4734a6.jpg)
+## Create Suggestion Page ('/suggest/create')
+![create_suggestion_page](https://user-images.githubusercontent.com/26518231/96970246-586b6e00-154e-11eb-9514-057e5f59d638.jpg)
+## Modify Suggestion Page ('/suggest/:id')
+![suggestion_modify_view](https://user-images.githubusercontent.com/26518231/96970338-7df87780-154e-11eb-86fa-b61599b96220.jpg)
