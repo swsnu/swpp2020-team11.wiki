@@ -58,6 +58,7 @@
 # Planning
 ## Implementation Plan
 ![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97113300-b6ee4300-172c-11eb-8490-f54d9883747c.jpg)
+
 The division is according to the importance, dependency and difficulties of tasks. important tasks are view related feature and not important tasks are not view related feature like gunicorn, nginx, airflow. their are additional feature. dependency is expressed through arrows. difficulties of tasks are expressed as numbers between 1 and 5. 
 
  Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
