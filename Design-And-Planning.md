@@ -57,7 +57,7 @@
 
 # Planning
 ## Implementation Plan
-
+![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97106917-bc856200-1707-11eb-88e0-23e12d10022a.jpg)
 ## Testing Plan
 ### Unit Testing
 ### Functional Testing
