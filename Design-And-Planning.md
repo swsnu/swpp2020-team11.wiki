@@ -1,5 +1,5 @@
 # Document Revision History
-<code> - Rev 1.0 2020-10-30 - Initial submission<code>
+- Rev 1.0 2020-10-30 - Initial submission
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 # E-R Diagram
