@@ -3,7 +3,7 @@
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 # E-R Diagram
-![E-R Diagram](https://user-images.githubusercontent.com/26518231/97114589-c07ba900-1734-11eb-8628-2dbeda2ade5a.jpg)
+![E-R Diagram](https://user-images.githubusercontent.com/26518231/97132594-cc925580-178a-11eb-99ad-f4a670aed406.jpg)
 
 Rectangles with title stand for entity set. attributes are listed inside rectangles, attributes wrapped by brace mean multi value attribute and indented attributes mean constitute attribute.
 rhombuses stand for relationship set. Rectangles without title and connected with relationship set means additional attribute for expressed that relationship set. 
