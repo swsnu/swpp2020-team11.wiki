@@ -3,7 +3,7 @@
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 
-Above architecture show generalization of the entire system. Server get requests from client, and nginx manage load balance to improve scalability and stability. gunicorn will django server with multi worker. Although python is single thread language. we can use cpu resource as most as possible.  
+Above architecture show generalization of the entire system. Server get requests from client, and nginx manage load balance to improve scalability and stability. gunicorn will run django server with multi worker. Although python is single thread language. we can use cpu resource as most as possible.  
 
 we need algorithms to find a best plan. algorithm module will write in C and deployed to aws lambda(serverless service) for improvement of performance. 
 we will use three kinds of external service. google map, tourapi, instagram. we will get place candidates from tour api and instagram. tour api offers tourist destination and managed by government. many people post some peed with hash tag and location. we will crawl them and process. instagram don't offer api. but there are some way to crawl instagram directly from web. we have to use latitude and longitude from map image. so we using google map api.
