@@ -27,6 +27,11 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
+## Front End Algorithms
+### Container
+1. Header
+2. Main
+### Components
 # Front End Components Relation
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 # Services
