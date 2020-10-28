@@ -51,7 +51,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickLogin(username: string, password: string): Call backend signin API. If successful, redirect to Main page. Else, alert user for login failure.  
   - onClickSignUp(): Redirect to SignUp page.
 - ModifySuggest
-  - onClickModify(suggestionID: number): 
+  - onClickModify(suggestionID: number): Modify Suggestion of suggestionID and redirect to SuggestList page.
 - Review
   - onClickPlace(order)(): Change order state. Review page shows changed place.
   - onClickSave(): Make new Review and redirect to HistoryList page.
@@ -87,11 +87,11 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 - HistoryItem
   - onClickReview(planID: number): Redirect to Review page. 
 - SuggestionItem
-  - onClickModify():
+  - onClickModify(suggestionID: number): Redirect to ModifySuggest page of selected Suggestion.
 - SuggestFormat
-  - onClickModify():
-  - onClickAddressInput():
-  - onClickUploadImage():
+  - onClickModify(): EXISTS?
+  - onClickAddressInput(): Call backend map API.
+  - onClickUploadImage(): Call backend image upload API.
 - PersonalityCheckPopup
   - onClickYes(): Redirect to PersonalityCheck Page.
   - onClickNo(): Redirect to Main page.
