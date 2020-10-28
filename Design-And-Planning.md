@@ -32,24 +32,24 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
 - Header
   - onClickLogo(): Redirect to Main page.
   - onClickLogin(): Redirect to SignIn page.
-  - onClickUserPage(): Show UserMenu.
+  - onClickUserPage(): Show/Close UserMenu.
 - Main
-  - onClickNormalPlan(): 
-  - onClickSpecialPlan():
-  - onClickManicPlan():
+  - onClickNormalPlan(): Call backend normal plan API and redirect to SuggestPlan page.
+  - onClickSpecialPlan(): Call backend special plan API and redirect to SuggestPlan page.
+  - onClickManicPlan(): Call backend manic plan API and redirect to SuggestPlan page.
 - CreateSuggest
-  - onClickCreate(): Save new suggestion to SuggestList.
+  - onClickCreate(): Save new suggestion and redirect to SuggestList page.
 - PersonalityCheck
   - onClickPrev(): Return to previous page.
   - onClickNext(): Go to next page.
   - onClickSubmit(): Call popup SubmitPopup.
 - SignIn
-  - onClickLogin():
-  - onClickSignUp():
+  - onClickLogin(username: string, password: string): Call backend signin API. If successful, redirect to Main page. Else, alert user for login failure.  
+  - onClickSignUp(): Redirect to SignUp page.
 - ModifySuggest
   - onClickModify():
 - Review
-  - onClickPlace(order):
+  - onClickPlace(order): 
   - onClickSave():
 - SuggestList
   - onClickCreate():
@@ -60,7 +60,7 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
 - ReservationInfo
   - onClickMainPage():
 - SignUp
-  - onClickSignUp():
+  - onClickSignUp(username: string, password: string, phoneNumber: string, dayOfBirth: string): Make a new user. If username is already used, alert user for signup failure. Else, call popup PersonalityCheckPopup.
 - HistoryCheck
   - onClickPrev():
   - onClickNext():
@@ -90,9 +90,9 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
   - onClickAddressInput():
   - onClickUploadImage():
 - PersonalityCheckPopup
-  - onClickYes():
-  - onClickNo():
-  - onClickClose():
+  - onClickYes(): Redirect to PersonalityCheck Page.
+  - onClickNo(): Redirect to Main page.
+  - onClickClose(): Redirect to Main page.
 # Front End Components Relation
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 # Services
