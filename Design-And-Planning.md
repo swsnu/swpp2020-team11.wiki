@@ -42,16 +42,16 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickSpecialPlan(): Call backend special plan API and redirect to SuggestPlan page.
   - onClickManicPlan(): Call backend manic plan API and redirect to SuggestPlan page.
 - CreateSuggest
-  - onClickCreate(): Save new suggestion and redirect to SuggestList page.
+  - onClickCreate(): Make new Suggestion and redirect to SuggestList page.
 - PersonalityCheck
-  - onClickPrev(): Return to previous page.
-  - onClickNext(): Go to next page.
+  - onClickPrev(): Show previous test questions.
+  - onClickNext(): Show next test questions.
   - onClickSubmit(): Call popup SubmitPopup.
 - SignIn
   - onClickLogin(username: string, password: string): Call backend signin API. If successful, redirect to Main page. Else, alert user for login failure.  
   - onClickSignUp(): Redirect to SignUp page.
 - ModifySuggest
-  - onClickModify():
+  - onClickModify(): 
 - Review
   - onClickPlace(order): 
   - onClickSave():
@@ -66,27 +66,27 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 - SignUp
   - onClickSignUp(username: string, password: string, phoneNumber: string, dayOfBirth: string): Make a new user. If username is already used, alert user for signup failure. Else, call popup PersonalityCheckPopup.
 - HistoryCheck
-  - onClickPrev():
-  - onClickNext():
+  - onClickPrev(): Show previous plan history list.
+  - onClickNext(): Show next plan history list.
 ### Components
 - UserMenu
-  - onClickHistory():
-  - onClickPersonality():
-  - onClickSuggestion():
-  - onClickLogOut():
+  - onClickHistory(): Redirect to HistoryList page.
+  - onClickPersonality(): Redirect to PersonalityCheck page.
+  - onClickSuggestion(): Redirect to SuggestList page.
+  - onClickLogOut(): Call backend logout API, and redirect to Main page.
 - NotLoggedIn
-  - onClickSignIn():
-  - onClickSignUp():
-  - onClickClose():
+  - onClickSignIn(): Redirect to SignIn page.
+  - onClickSignUp(): Redirect to SignUp page.
+  - onClickClose(): Remain in Main page. Main page calls popup NotLoggedIn again.
 - SubmitPopup
-  - onClickYes(): Save 
-  - onClickNo():
-  - onClickClose():
+  - onClickYes(): Call backend personality analyze API and save personality type to user. Redirect to Main page.
+  - onClickNo(): Remain in PersonalityCheck page.
+  - onClickClose(): Remain in PersonalityCheck page.
 - QuestionItem
   - onClickScore(score):
 - HistoryItem
-  - onClickReview():
-  - onClickModify():
+  - onClickReview(): Redirect to Review page.
+  - onClickModify(): 
 - SuggestionItem
   - onClickModify():
 - SuggestFormat
