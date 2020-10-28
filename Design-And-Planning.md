@@ -38,9 +38,9 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickLogin(): Redirect to SignIn page.
   - onClickUserPage(): Show/Close UserMenu.
 - Main
-  - onClickNormalPlan(): Call backend normal plan API and redirect to SuggestPlan page.
-  - onClickSpecialPlan(): Call backend special plan API and redirect to SuggestPlan page.
-  - onClickManicPlan(): Call backend manic plan API and redirect to SuggestPlan page.
+  - onClickNormalPlan(): Call backend Plan API and redirect to SuggestPlan page.
+  - onClickSpecialPlan(): Call backend Plan API and redirect to SuggestPlan page.
+  - onClickManicPlan(): Call backend Plan API and redirect to SuggestPlan page.
 - CreateSuggest
   - onClickCreate(): Make new Suggestion and redirect to SuggestList page.
 - PersonalityCheck
@@ -51,23 +51,23 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickLogin(username: string, password: string): Call backend signin API. If successful, redirect to Main page. Else, alert user for login failure.  
   - onClickSignUp(): Redirect to SignUp page.
 - ModifySuggest
-  - onClickModify(): 
+  - onClickModify(suggestionID: number): 
 - Review
-  - onClickPlace(order): 
-  - onClickSave():
+  - onClickPlace(order)(): Change order state. Review page shows changed place.
+  - onClickSave(): Make new Review and redirect to HistoryList page.
 - SuggestList
-  - onClickCreate():
-  - onClickPrev():
-  - onClickNext():
+  - onClickCreate(): Redirect to CreateSuggest page.
+  - onClickPrev(): Show previous Suggestion list.
+  - onClickNext(): Show next Suggestion list.
 - SuggestPlan
-  - onClickReservation():
+  - onClickReservation(): Call backend reserve API and redirect to ReservationInfo page.
 - ReservationInfo
-  - onClickMainPage():
+  - onClickMainPage(): Redirect to Main page.
 - SignUp
   - onClickSignUp(username: string, password: string, phoneNumber: string, dayOfBirth: string): Make a new user. If username is already used, alert user for signup failure. Else, call popup PersonalityCheckPopup.
 - HistoryCheck
-  - onClickPrev(): Show previous plan history list.
-  - onClickNext(): Show next plan history list.
+  - onClickPrev(): Show previous Plan list.
+  - onClickNext(): Show next Plan list.
 ### Components
 - UserMenu
   - onClickHistory(): Redirect to HistoryList page.
@@ -83,10 +83,9 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickNo(): Remain in PersonalityCheck page.
   - onClickClose(): Remain in PersonalityCheck page.
 - QuestionItem
-  - onClickScore(score):
+  - onClickScore(score)(): Save score in state.
 - HistoryItem
-  - onClickReview(): Redirect to Review page.
-  - onClickModify(): 
+  - onClickReview(planID: number): Redirect to Review page. 
 - SuggestionItem
   - onClickModify():
 - SuggestFormat
