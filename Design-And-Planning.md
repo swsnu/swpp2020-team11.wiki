@@ -18,7 +18,7 @@ There are limits to get Instagram feed per day. We will run crawling and process
 
 Rectangle with title stands for entity set. Attributes are listed inside rectangles. Attribute wrapped by brace means multi value attribute and indented attribute means constitute attribute.
 
-Rhombuse stands for relationship set. Rectangle without title and connected with relationship set means additional attribute expressed for that relationship set. 
+Rhombus stands for relationship set. Rectangle without title and connected with relationship set means additional attribute expressed for that relationship set. 
 
 Triangle with ISA text means "is a" relation. (e.g. Half Day Off table inherits plan table)
 
