@@ -34,7 +34,7 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
 - onClickLogin: Redirect to SignIn page.
 - onClickUserPage: Show UserMenu.
 2. Main
-- onClickNormalPlan:
+- onClickNormalPlan: 
 - onClickSpecialPlan:
 - onClickManicPlan:
 ### Components
@@ -89,7 +89,7 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
 ## Implementation Plan
 ![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97113300-b6ee4300-172c-11eb-8490-f54d9883747c.jpg)
 
-The division is according to the importance, dependency and difficulties of tasks. important tasks are view related feature and not important tasks are not view related feature like gunicorn, nginx, airflow. their are additional feature. dependency is expressed through arrows. difficulties of tasks are expressed as numbers between 1 and 5. 
+Divided based on the importance, dependency and difficulty of tasks. Important tasks are view related features and non-view related features (e.g. gunicorn, nginx, airflow) are additional features. Dependency of each partition is expressed through arrows. The level of difficulty varies between 1 to 5. 
 
  Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
  --- | --- | --- | --- | --- | --- | ---
