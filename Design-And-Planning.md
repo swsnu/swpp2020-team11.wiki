@@ -30,16 +30,69 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
 ## Front End Algorithms
 ### Container
 - Header
-  - onClickLogo: Redirect to Main page.
-  - onClickLogin: Redirect to SignIn page.
-  - onClickUserPage: Show UserMenu.
+  - onClickLogo(): Redirect to Main page.
+  - onClickLogin(): Redirect to SignIn page.
+  - onClickUserPage(): Show UserMenu.
 - Main
-  - onClickNormalPlan: 
-  - onClickSpecialPlan:
-  - onClickManicPlan:
-3. CreateSuggest
-- onClickCreate: 
+  - onClickNormalPlan(): 
+  - onClickSpecialPlan():
+  - onClickManicPlan():
+- CreateSuggest
+  - onClickCreate(): Save new suggestion to SuggestList.
+- PersonalityCheck
+  - onClickPrev(): Return to previous page.
+  - onClickNext(): Go to next page.
+  - onClickSubmit(): Call popup SubmitPopup.
+- SignIn
+  - onClickLogin():
+  - onClickSignUp():
+- ModifySuggest
+  - onClickModify():
+- Review
+  - onClickPlace(order):
+  - onClickSave():
+- SuggestList
+  - onClickCreate():
+  - onClickPrev():
+  - onClickNext():
+- SuggestPlan
+  - onClickReservation():
+- ReservationInfo
+  - onClickMainPage():
+- SignUp
+  - onClickSignUp():
+- HistoryCheck
+  - onClickPrev():
+  - onClickNext():
 ### Components
+- UserMenu
+  - onClickHistory():
+  - onClickPersonality():
+  - onClickSuggestion():
+  - onClickLogOut():
+- NotLoggedIn
+  - onClickSignIn():
+  - onClickSignUp():
+  - onClickClose():
+- SubmitPopup
+  - onClickYes():
+  - onClickNo():
+  - onClickClose():
+- QuestionItem
+  - onClickScore(score):
+- HistoryItem
+  - onClickReview():
+  - onClickModify():
+- SuggestionItem
+  - onClickModify():
+- SuggestFormat
+  - onClickModify():
+  - onClickAddressInput():
+  - onClickUploadImage():
+- PersonalityCheckPopup
+  - onClickYes():
+  - onClickNo():
+  - onClickClose():
 # Front End Components Relation
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 # Services
