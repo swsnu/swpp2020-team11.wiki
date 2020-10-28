@@ -3,27 +3,31 @@
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 
-Above architecture show generalization of the entire system. Server get requests from client, and nginx manage load balance to improve scalability and stability. gunicorn will run django server with multi worker. Although python is single thread language. we can use cpu resource as most as possible.  
+Above architecture shows generalization of the entire system. 
 
-we need algorithms to find a best plan. algorithm module will write in C and deployed to aws lambda(serverless service) for improvement of performance. 
+Server gets requests from client. Nginx manages load balance to improve scalability and stability. Gunicorn will run django server with multi worker. Although python is a single thread language, we can use CPU resource as much as possible. 
 
-we will use three kinds of external service. google map, tourapi, instagram. we will get place candidates from tour api and instagram. tour api offers tourist destination and managed by government. many people post some peed with hash tag and location. we will crawl them and process. instagram don't offer api. but there are some way to crawl instagram directly from web. we have to use latitude and longitude from map image. so we using google map api.
+Algorithm module to find a best plan will be written in C and deployed to AWS Lambda(serverless service) for improvement of performance. 
 
-there are limits to get peed in a day. we will run crawling and processing them every day using airflow (workflow management tool) 
+We will use three kinds of external service: TourAPI, Instagram, and Google Map. We will get place candidates from TourAPI and Instagram. TourAPI offers tourist destination and is managed by government. Also, we will crawl Instagram feed with hash tag and location and process. Since Instagram doesn't offer API, we will crawl Instagram data directly from web by alternative method. Lastly, we use Google Map API to use latitude and longitude from map image.
+
+There are limits to get Instagram feed per day. We will run crawling and process them every day using Airflow(workflow management tool).
 
 # E-R Diagram
 ![E-R Diagram](https://user-images.githubusercontent.com/26518231/97132594-cc925580-178a-11eb-99ad-f4a670aed406.jpg)
 
-Rectangles with title stand for entity set. attributes are listed inside rectangles, attributes wrapped by brace mean multi value attribute and indented attributes mean constitute attribute.
-rhombuses stand for relationship set. Rectangles without title and connected with relationship set means additional attribute for expressed that relationship set. 
-triangle with isa text means "is a" relation for example Half Day Off table inherit plan table. 
+Rectangle with title stands for entity set. Attributes are listed inside rectangles. Attribute wrapped by brace means multi value attribute and indented attribute means constitute attribute.
 
-we are basically plan recommend service. so mainly we have User, Plan, Place, Taxi entity. to find a best plan for customer we use information about personality for customer and features for place. we will get place data from instagram. so we additionally need Instagram and Hash tag information. Although we offer only one type of trip, half day off. but we choose "is a" relation for scalability. If we want to add more type of trip we just add one more entity related with plan entity. rhombuses express every relationship between entities.
+Rhombuse stands for relationship set. Rectangle without title and connected with relationship set means additional attribute expressed for that relationship set. 
+
+Triangle with ISA text means "is a" relation. (e.g. Half Day Off table inherits plan table)
+
+ASAP GO is basically a plan recommendation service, so mainly it has User, Plan, Place, Taxi entity. To find a best plan for customer we use information about customer's personality and features of place. We will get place data from Instagram, so we additionally need Instagram and Hash tag information. Although we offer only one type of trip, half day off, but we chose "is a" relation for scalability. If we want to add more type of trip we just need to add one more entity related with plan entity. rhombuses express every relationship between entities.
 
 # Table Schema
 ![model_relations](https://user-images.githubusercontent.com/26518231/97114611-e43eef00-1734-11eb-9531-8f859f60fd88.jpg)
 
-Rectangles stand for table schema. attributes wrapped by brace mean many-to-many relationship. connected by two direction edges with corresponding attributes. one direction edge represents a foreign key. 
+Rectangle stands for table schema. Attribute wrapped by brace means many-to-many relationship, connected by two direction edges with corresponding attribute. One direction edge represents a foreign key. 
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
@@ -75,7 +79,7 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
   - onClickSignUp():
   - onClickClose():
 - SubmitPopup
-  - onClickYes():
+  - onClickYes(): Save 
   - onClickNo():
   - onClickClose():
 - QuestionItem
@@ -106,7 +110,7 @@ Rectangles stand for table schema. attributes wrapped by brace mean many-to-many
  &nbsp; | user/logout/ | Log out user|X|X|X
  &nbsp; | user/personality/ | X | Set item of personality | X | X
  &nbsp; | user/ | Get Logged-in state | Create new user|x|x
- **Plan** | plan/ |Get item of Suggested Plan|x|x|x
+ **Plan** | plan/ | Get item of Suggested Plan|x|x|x
  &nbsp; | plan/reservation/ | Get item of information about taxi reservation|X|X|X
  &nbsp; | plan/history/ | Get item list of plan history |X|X|X
  **Review** | review/ | Get item list of review | Create New item for Review |X|X
@@ -148,20 +152,20 @@ Divided based on the importance, dependency and difficulty of tasks. Important t
 
  Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
  --- | --- | --- | --- | --- | --- | ---
- **Main** | go to suggested plan page with head count | 1 | 60 | 2 | &nbsp; | &nbsp;
- **Sign Up** | sign up and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
- **Sign In** | sign in/out and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
- **Personality Check** | personality check and submit | 1 | 60 | 3 | &nbsp; | &nbsp;
+ **Main** | Go to suggested plan page with head count | 1 | 60 | 2 | &nbsp; | &nbsp;
+ **Sign Up** | Sign up and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
+ **Sign In** | Sign in/out and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
+ **Personality Check** | Personality check and submit | 1 | 60 | 3 | &nbsp; | &nbsp;
  &nbsp; | Personality check using ML | 4 | 240 | 4 | &nbsp; | using ml api
- **Suggested Plan** | Calculate preference for place | 3 | 180 | 4 | &nbsp; | set proper weight in rule base
-&nbsp; | find a best plan using algorithm | 5 | 240 | 5 | &nbsp; | implement graph traverse algorithm in c, and deploy to lambda
-&nbsp; | show proper information | 1 | 60 | 2 | &nbsp; | &nbsp;
-&nbsp; | make an reservation | 1 | 60 | 3 | &nbsp; | &nbsp;
- **History** | go to review page | 1 | 60 | 3 | &nbsp; | &nbsp;
- **Review** | Create review and go to history page | 1 | 60 | 3 | &nbsp; | using google map api
- **Accumulate Place** | Create/modify suggestion and suggest list | 1 | 60 | 3 | &nbsp; | using google map api
- &nbsp; | Data Crawling from instagram | 5 | 480 | 5 | &nbsp; | using airflow, instagram crawling
- **Deployment** | Set Gunicorn and nginx | 3 | 120 | 5 | &nbsp; | using gunicorn, nginx with aws
+ **Suggested Plan** | Calculate preference for place | 3 | 180 | 4 | &nbsp; | Set proper weight in rule base
+&nbsp; | Find a best plan using algorithm | 5 | 240 | 5 | &nbsp; | Implement graph traverse algorithm in c, and deploy to lambda
+&nbsp; | Show proper information | 1 | 60 | 2 | &nbsp; | &nbsp;
+&nbsp; | Make an reservation | 1 | 60 | 3 | &nbsp; | &nbsp;
+ **History** | Go to review page | 1 | 60 | 3 | &nbsp; | &nbsp;
+ **Review** | Create review and go to history page | 1 | 60 | 3 | &nbsp; | Using google map api
+ **Accumulate Place** | Create/modify suggestion and suggest list | 1 | 60 | 3 | &nbsp; | Using google map api
+ &nbsp; | Data Crawling from instagram | 5 | 480 | 5 | &nbsp; | Using Airflow, Instagram crawling
+ **Deployment** | Set Gunicorn and nginx | 3 | 120 | 5 | &nbsp; | Using gunicorn, nginx with aws
 
 ## Testing Plan
 ### Unit Testing
