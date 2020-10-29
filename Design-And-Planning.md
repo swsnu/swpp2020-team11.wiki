@@ -3,31 +3,31 @@
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 
-Above architecture shows generalization of the entire system. 
+Above architecture shows a generalization of the entire system. 
 
-Server gets requests from client. Nginx manages load balance to improve scalability and stability. Gunicorn will run django server with multi worker. Although python is a single thread language, we can use CPU resource as much as possible. 
+Server gets requests from client. Nginx manages load balance to improve scalability and stability. Gunicorn will run django server with multi worker. Although python is a single thread language, we can use CPU resources as much as possible. 
 
-Algorithm module to find a best plan will be written in C and deployed to AWS Lambda(serverless service) for improvement of performance. 
+Algorithm module to find the best plan will be written in C and deployed to AWS Lambda(serverless service) for improvement of performance. 
 
-We will use three kinds of external service: TourAPI, Instagram, and Google Map. We will get place candidates from TourAPI and Instagram. TourAPI offers tourist destination and is managed by government. Also, we will crawl Instagram feed with hash tag and location and process. Since Instagram doesn't offer API, we will crawl Instagram data directly from web by alternative method. Lastly, we use Google Map API to use latitude and longitude from map image.
+We will use three kinds of external service: TourAPI, Instagram, and Google Map. We will get place candidates from TourAPI and Instagram. TourAPI offers tourist destinations and is managed by government. Also, we will crawl Instagram feed with hashtags and locations and processes. Since Instagram doesn't offer API, we will crawl Instagram data directly from web by an alternative method. Lastly, we use Google Map API to use latitude and longitude from map image.
 
-There are limits to get Instagram feed per day. We will run crawling and process them every day using Airflow(workflow management tool).
+There are limits to get Instagram to feed per day. We will run crawling and process them every day using Airflow(workflow management tool).
 
 # E-R Diagram
 ![E-R Diagram](https://user-images.githubusercontent.com/26518231/97132594-cc925580-178a-11eb-99ad-f4a670aed406.jpg)
 
-Rectangle with title stands for entity set. Attributes are listed inside rectangles. Attribute wrapped by brace means multi value attribute and indented attribute means constitute attribute.
+Rectangle with title stands for entity set. Attributes are listed inside rectangles. Attribute wrapped by brace means multi-value attribute and indented attribute means constitute attribute.
 
 Rhombus stands for relationship set. Rectangle without title and connected with relationship set means additional attribute expressed for that relationship set. 
 
 Triangle with ISA text means "is a" relation. (e.g. Half Day Off table inherits plan table)
 
-ASAP GO is basically a plan recommendation service, so mainly it has User, Plan, Place, Taxi entity. To find a best plan for customer we use information about customer's personality and features of place. We will get place data from Instagram, so we additionally need Instagram and Hash tag information. Although we offer only one type of trip, half day off, but we chose "is a" relation for scalability. If we want to add more type of trip we just need to add one more entity related with plan entity. rhombuses express every relationship between entities.
+ASAP GO is basically a plan recommendation service, so mainly it has User, Plan, Place, Taxi entity. To find the best plan for customers we use information about customer's personalities and features of the place. We will get place data from Instagram, so we additionally need Instagram and Hashtag information. Although we offer only one type of trip, half-day off, we chose "is a" relation for scalability. If we want to add more types of trips we just need to add one more entity related to the planning entity. rhombuses express every relationship between entities.
 
 # Table Schema
 ![model_relations](https://user-images.githubusercontent.com/26518231/97114611-e43eef00-1734-11eb-9531-8f859f60fd88.jpg)
 
-Rectangle stands for table schema. Attribute wrapped by brace means many-to-many relationship, connected by two direction edges with corresponding attribute. One direction edge represents a foreign key. 
+Rectangle stands for table schema. Attribute wrapped by brace means many-to-many relationships, connected by two direction edges with the corresponding attributes. One direction edge represents a foreign key. 
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
@@ -48,25 +48,25 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickNext(): Show next test questions.
   - onClickSubmit(): Call popup SubmitPopup.
 - SignIn
-  - onClickLogin(username: string, password: string): Call backend signin API. If successful, redirect to Main page. Else, alert user for login failure.  
+  - onClickLogin(username: string, password: string): Call backend sign-in API. If successful, redirect to Main page. Else, alert the user for login failure.  
   - onClickSignUp(): Redirect to SignUp page.
 - ModifySuggest
   - onClickModify(suggestionID: number): Modify Suggestion of suggestionID and redirect to SuggestList page.
 - Review
   - onClickPlace(order)(): Change order state. Review page shows changed place.
-  - onClickSave(): Make new Review and redirect to HistoryList page.
+  - onClickSave(): Make a new Review and redirect to HistoryList page.
 - SuggestList
   - onClickCreate(): Redirect to CreateSuggest page.
-  - onClickPrev(): Show previous Suggestion list.
+  - onClickPrev(): Show the previous Suggestion list.
   - onClickNext(): Show next Suggestion list.
 - SuggestPlan
   - onClickReservation(): Call backend reserve API and redirect to ReservationInfo page.
 - ReservationInfo
   - onClickMainPage(): Redirect to Main page.
 - SignUp
-  - onClickSignUp(username: string, password: string, phoneNumber: string, dayOfBirth: string): Make a new user. If username is already used, alert user for signup failure. Else, call popup PersonalityCheckPopup.
+  - onClickSignUp(username: string, password: string, phoneNumber: string, dayOfBirth: string): Make a new user. If the username is already used, alert the user for signup failure. Else, call popup PersonalityCheckPopup.
 - HistoryCheck
-  - onClickPrev(): Show previous Plan list.
+  - onClickPrev(): Show the previous Plan list.
   - onClickNext(): Show next Plan list.
 ### Components
 - UserMenu
@@ -147,7 +147,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 ## Implementation Plan
 ![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97113300-b6ee4300-172c-11eb-8490-f54d9883747c.jpg)
 
-Divided based on the importance, dependency and difficulty of tasks. Important tasks are view related features and non-view related features (e.g. gunicorn, nginx, airflow) are additional features. Dependency of each partition is expressed through arrows. The level of difficulty varies between 1 to 5. 
+Divided based on the importance, dependency, and difficulty of tasks. Important tasks are view related features and non-view related features (e.g. gunicorn, nginx, airflow) are additional features. Dependency of each partition is expressed through arrows. The level of difficulty varies between 1 to 5. 
 
  Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
  --- | --- | --- | --- | --- | --- | ---
@@ -168,7 +168,17 @@ Divided based on the importance, dependency and difficulty of tasks. Important t
 
 ## Testing Plan
 ### Unit Testing
-### Functional Testing
+All of our components and modules are subject to Unit testing. We will use tools that we used to use for unit testing. We aim to cover more than 90% of each, and we aim to achieve 100% coverage for special factors such as travel algorithms for recommendations, which are the core.
+- Jest for Javascript Unit test
+- Enzyme for React Unit test
+- Django for Python Unit test
 ### Integration Testing
-
+Before Unit Testing is completed and we enter the Functional Testing stage, we will test all features on a page-by-page basis. We will cross-validate the functions other than the parts each of us is responsible for. For all the features implemented, we will ensure that the input from the front-end is properly processed in the back-end and shown back to the front end.
+- Jest for Javascript Integration test
+- Enzyme for React Integration test
+- Django for Python Integration test
+Functional Testing
+As you proceed with the Integration Testing, make sure that the specified features and pop-up windows are implemented along with the match Spec. We will check whether features are implemented correctly as the design & spec which we have written and see if all the features are working properly. If some features do not work properly, we will see if we can show the appropriate error message. If we have time to spare, we want to add functions that can help users in addition to the necessary functions while performing functional testing. Testing will take advantage of the Katalon Studio, a web automation testing tool.
+- Katalon Studio for Functional Test
+- Cucumber for Acceptance Test
 ## Deployment Plan
