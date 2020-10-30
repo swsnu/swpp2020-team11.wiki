@@ -46,7 +46,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
-## Front End Algorithms
+## Front End Features
 ### Container
 - Header
   - onClickLogo(): Redirect to Main page.
@@ -104,7 +104,6 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 - SuggestionItem
   - onClickModify(suggestionID: number): Redirect to ModifySuggest page of selected Suggestion.
 - SuggestFormat
-  - onClickModify(): EXISTS?
   - onClickAddressInput(): Call backend map API.
   - onClickUploadImage(): Call backend image upload API.
 - PersonalityCheckPopup
