@@ -100,7 +100,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 
 # Services
-##Redux State
+## Redux State
 - AccountReducer
   - isLoggedIn : set true if user is logged in
   - user_id : user_id is user's backend id
@@ -122,7 +122,15 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
  &nbsp; | signOut() | send request to backend to signout | isLoggedIn is set false
  &nbsp; | makePersonality(result of personality check:list of int) | send the result of personality check to backend to calculate the user's OCEAN(NEO-PI) scale | X
  **Plan** | getPlan() | send request to backend, and get trip plans | save plans in redux
-
+ &nbsp; | getReservation() | send request to backend, and get information of reservations | save reservation in redux
+ &nbsp; | getHistory() | send request to backend, and get information of trip history | save history in redux
+ **Review** | getReview() | send request to backend, and get the list of review | save the list of review in redux
+ &nbsp; | makeReview(five-star: int, comment: string) | send the result of five-star rating and comment to backend to confirm new review | X
+ &nbsp; | getReviewById() | send request to backend, and get a specific review | save the specific review in redux
+ **Suggestion** | getSuggestion() | send request to backend, and get list of suggested locations | save the list of suggested locations in redux
+ &nbsp; | makeSuggestion(location: string, name: string, tag: list of string, description: string) | send suggested location's information to backend, and the manager can see the information | X
+ &nbsp; | getSuggestionByID() | send request to backend, and get the user's specific suggestion | save the specific suggestion in redux
+ &nbsp; | changeSuggestion(location: string, name: string, tag: list of string, description: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
 
 
 # API
