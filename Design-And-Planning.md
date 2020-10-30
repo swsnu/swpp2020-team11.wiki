@@ -29,6 +29,21 @@ ASAP GO is basically a plan recommendation service, so mainly it has User, Plan,
 
 Rectangle stands for table schema. Attribute wrapped by brace means many-to-many relationships, connected by two direction edges with the corresponding attributes. One direction edge represents a foreign key. 
 
+# API
+ Model | API | GET | POST | PUT | DELETE 
+ --- | --- | --- | --- | --- | ---
+ **User** |user/login/ |X|Log in user|X|X
+ &nbsp; | user/logout/ | Log out user|X|X|X
+ &nbsp; | user/personality/ | X | Set item of personality | X | X
+ &nbsp; | user/ | Get Logged-in state | Create new user|x|x
+ **Plan** | plan/ | Get item of Suggested Plan|x|x|x
+ &nbsp; | plan/reservation/ | Get item of information about taxi reservation|X|X|X
+ &nbsp; | plan/history/ | Get item list of plan history |X|X|X
+ **Review** | review/ | Get item list of review | Create New item for Review |X|X
+ &nbsp; |review/:id/|Get item of Review|X|X|X
+ **Suggestion** |suggest/|Get item list of suggestion history|Create New item of suggestion|X|X
+ &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
+
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
 ## Front End Algorithms
@@ -132,23 +147,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
  &nbsp; | getSuggestionByID() | send request to backend, and get the user's specific suggestion | save the specific suggestion in redux
  &nbsp; | changeSuggestion(location: string, name: string, tag: list of string, description: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
 
-
-# API
- Model | API | GET | POST | PUT | DELETE 
- --- | --- | --- | --- | --- | ---
- **User** |user/login/ |X|Log in user|X|X
- &nbsp; | user/logout/ | Log out user|X|X|X
- &nbsp; | user/personality/ | X | Set item of personality | X | X
- &nbsp; | user/ | Get Logged-in state | Create new user|x|x
- **Plan** | plan/ | Get item of Suggested Plan|x|x|x
- &nbsp; | plan/reservation/ | Get item of information about taxi reservation|X|X|X
- &nbsp; | plan/history/ | Get item list of plan history |X|X|X
- **Review** | review/ | Get item list of review | Create New item for Review |X|X
- &nbsp; |review/:id/|Get item of Review|X|X|X
- **Suggestion** |suggest/|Get item list of suggestion history|Create New item of suggestion|X|X
- &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
-
-# View
+# Specific View Detail
 ![Page_Link](https://user-images.githubusercontent.com/49562343/97585883-f7a3d000-1a3c-11eb-986e-e96a73566660.png)
 ## Main Page ('/')
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
@@ -211,22 +210,22 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 
 Divided based on the importance, dependency, and difficulty of tasks. Important tasks are view related features and non-view related features (e.g. gunicorn, nginx, airflow) are additional features. Dependency of each partition is expressed through arrows. The level of difficulty varies between 1 to 5. 
 
- Field | Features | Difficulties(1-5) | Time(mins) | Sprints | Person | Challenge 
+ Field | Features | Difficulties(1-5) | Time(hours) | Sprints | Person | Challenge 
  --- | --- | --- | --- | --- | --- | ---
- **Main** | Go to suggested plan page with head count | 1 | 60 | 2 | &nbsp; | &nbsp;
- **Sign Up** | Sign up and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
- **Sign In** | Sign in/out and go to main page | 1 | 60 | 2 | &nbsp; | &nbsp;
- **Personality Check** | Personality check and submit | 1 | 60 | 3 | &nbsp; | &nbsp;
- &nbsp; | Personality check using ML | 4 | 240 | 4 | &nbsp; | using ml api
- **Suggested Plan** | Calculate preference for place | 3 | 180 | 4 | &nbsp; | Set proper weight in rule base
-&nbsp; | Find a best plan using algorithm | 5 | 240 | 5 | &nbsp; | Implement graph traverse algorithm in c, and deploy to lambda
-&nbsp; | Show proper information | 1 | 60 | 2 | &nbsp; | &nbsp;
-&nbsp; | Make an reservation | 1 | 60 | 3 | &nbsp; | &nbsp;
- **History** | Go to review page | 1 | 60 | 3 | &nbsp; | &nbsp;
- **Review** | Create review and go to history page | 1 | 60 | 3 | &nbsp; | Using google map api
- **Accumulate Place** | Create/modify suggestion and suggest list | 1 | 60 | 3 | &nbsp; | Using google map api
- &nbsp; | Data Crawling from instagram | 5 | 480 | 5 | &nbsp; | Using Airflow, Instagram crawling
- **Deployment** | Set Gunicorn and nginx | 3 | 120 | 5 | &nbsp; | Using gunicorn, nginx with aws
+ **Main** | Go to suggested plan page with head count | 1 | 1 | 2 | 이해동 | &nbsp;
+ **Sign Up** | Sign up and go to main page | 1 | 1 | 2 | 김준평 | &nbsp;
+ **Sign In** | Sign in/out and go to main page | 1 | 1 | 2 | 김도형 | &nbsp;
+ **Personality Check** | Personality check and submit | 1 | 10 | 3 | 손강원 | &nbsp;
+ &nbsp; | Personality check using ML | 4 | 4 | 4 | 김준평 | using ml api
+ **Suggested Plan** | Calculate preference for place | 3 | 3 | 4 | 이해동 | Set proper weight in rule base
+&nbsp; | Find a best plan using algorithm | 5 | 4 | 5 | 손강원 | Implement graph traverse algorithm in c, and deploy to lambda
+&nbsp; | Show proper information | 1 | 1 | 2 | 김도형 | &nbsp;
+&nbsp; | Make an reservation | 1 | 1 | 3 | 손강원 | &nbsp;
+ **History** | Go to review page | 1 | 1 | 3 | 이해동 | &nbsp;
+ **Review** | Create review and go to history page | 1 | 1 | 3 | 김준평 | Using google map api
+ **Accumulate Place** | Create/modify suggestion and suggest list | 1 | 1 | 3 | 김도형 | Using google map api
+ &nbsp; | Data Crawling from instagram | 5 | 8 | 5 | 이해동 | Using Airflow, Instagram crawling
+ **Deployment** | Set Gunicorn and nginx | 3 | 2 | 5 | 손강원 | Using gunicorn, nginx with aws
 
 ## Testing Plan
 ### Unit Testing
@@ -243,4 +242,4 @@ Functional Testing
 As you proceed with the Integration Testing, make sure that the specified features and pop-up windows are implemented along with the match Spec. We will check whether features are implemented correctly as the design & spec which we have written and see if all the features are working properly. If some features do not work properly, we will see if we can show the appropriate error message. If we have time to spare, we want to add functions that can help users in addition to the necessary functions while performing functional testing. Testing will take advantage of the Katalon Studio, a web automation testing tool.
 - Katalon Studio for Functional Test
 - Cucumber for Acceptance Test
-## Deployment Plan
+
