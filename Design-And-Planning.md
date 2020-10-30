@@ -98,9 +98,27 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickClose(): Redirect to Main page.
 # Front End Components Relation
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
+
 # Services
-- reducer 에 대한 상세한 내용
-- action
+##Redux State
+- AccountReducer
+  - isLoggedIn : set true if user is logged in
+  - user_id : user_id is user's backend id
+- Plan
+  - plans : list of tuples for trip information (ex: location, transportation time&distance)
+  - reservation : list of tuples for reservations(ex: taxi payment, waiting time for taxi)
+  - history : list of previous plans
+- Review
+  - review_list : list of the reviews for previous plans
+  - review_detail : save the specific review
+- Suggestion
+  - suggestions : save the list of the user's suggestions
+  - suggestion_detail : save the user's specific suggestion
+## action
+  Model | Action | Function | Effect
+  --- | --- | --- | --- | --- | ---
+  **Account | signUp(username: string, password: string) | send ID/password to backend, and receive a result of signup | X
+  &nbsp; | signIn(username: string, password: string) | send ID/Password to backend, and receive a result of signin | isLoggedIn is set true and save user_id
 
 # API
  Model | API | GET | POST | PUT | DELETE 
