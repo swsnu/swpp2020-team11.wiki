@@ -115,10 +115,11 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - suggestions : save the list of the user's suggestions
   - suggestion_detail : save the user's specific suggestion
 ## action
-  |Model | Action | Function | Effect|
-  |--- | --- | --- | --- | --- | ---|
-  |**Account | signUp(username: string, password: string) | send ID/password to backend, and receive a result of signup | X|
-  |&nbsp; | signIn(username: string, password: string) | send ID/Password to backend, and receive a result of signin | isLoggedIn is set true and save user_id|
+  Model | Action | Function | Effect
+ --- | --- | --- | --- 
+
+
+
 
 # API
  Model | API | GET | POST | PUT | DELETE 
