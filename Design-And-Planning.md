@@ -115,9 +115,13 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - suggestions : save the list of the user's suggestions
   - suggestion_detail : save the user's specific suggestion
 ## action
-  Model | Action | Function | Effect
+ Model | Action | Function | Effect
  --- | --- | --- | --- 
-
+ **Account** | signUp(username: string, password: string) | send ID/Password to backend, and receive a result of signup | X
+ &nbsp; | signIn(username: string, password: string) | send ID/Password to backend, and receive a result of signin | isLoggedIn is set true and save user_id
+ &nbsp; | signOut() | send request to backend to signout | isLoggedIn is set false
+ &nbsp; | makePersonality(result of personality check:list of int) | send the result of personality check to backend to calculate the user's OCEAN(NEO-PI) scale | X
+ **Plan** | getPlan() | send request to backend, and get trip plans | save plans in redux
 
 
 
