@@ -13,6 +13,11 @@ We will use three kinds of external service: TourAPI, Instagram, and Google Map.
 
 There are limits to get Instagram to feed per day. We will run crawling and process them every day using Airflow(workflow management tool).
 
+# Model View Controller
+![MVC](https://user-images.githubusercontent.com/26518231/97743483-1384a000-1b29-11eb-866f-dfbe8479499f.jpg)
+
+above controller shows that how each view communicate with backend. For almost every view communication with model level is enough. But two kinds of request, get suggested plan and make a reservation need service to manage business logic
+
 # E-R Diagram
 ![E-R Diagram](https://user-images.githubusercontent.com/26518231/97132594-cc925580-178a-11eb-99ad-f4a670aed406.jpg)
 
