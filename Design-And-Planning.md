@@ -113,6 +113,9 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 # Front End Components Relation
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 
+Solid lines stand for redirection page, and dotted lines means that popup will be 
+ shown up if specific button is clicked. Double line connects Container and  subcomponents not related with action. 
+
 # Services
 ## Redux State
 - AccountReducer
