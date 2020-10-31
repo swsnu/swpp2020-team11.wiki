@@ -1,5 +1,6 @@
 # Document Revision History
 - Rev 1.0 2020-10-30 - Initial submission
+
 # System Architecture
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/26518231/96995758-a772cc80-1569-11eb-9fcd-d93cc8abde58.jpg)
 
@@ -51,7 +52,9 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
+
 ## Front End Features
+
 ### Container
 - Header
   - onClickLogo(): Redirect to Main page.
@@ -88,6 +91,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 - HistoryCheck
   - onClickPrev(): Show the previous Plan list.
   - onClickNext(): Show next Plan list.
+
 ### Components
 - UserMenu
   - onClickHistory(): Redirect to HistoryList page.
@@ -115,6 +119,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
   - onClickYes(): Redirect to PersonalityCheck Page.
   - onClickNo(): Redirect to Main page.
   - onClickClose(): Redirect to Main page.
+
 # Front End Components Relation
 ![frontend-components-relation](https://user-images.githubusercontent.com/26518231/97085906-5cd17d00-165b-11eb-87c9-0bcc45a33dd8.jpg)
 ![line-explanation](https://user-images.githubusercontent.com/24264246/97743439-010a6680-1b29-11eb-9157-09f70fc93051.png)
@@ -123,6 +128,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
  shown up if specific button is clicked. Double line connects Container and  subcomponents not related with action. 
 
 # Services
+
 ## Redux State
 - AccountReducer
   - isLoggedIn : set true if user is logged in
@@ -137,6 +143,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
 - Suggestion
   - suggestions : save the list of the user's suggestions
   - suggestion_detail : save the user's specific suggestion
+
 ## action
  Model | Action | Function | Effect
  --- | --- | --- | --- 
@@ -157,63 +164,78 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
 
 # View Relation
 ![ui-specification](https://user-images.githubusercontent.com/26518231/97769294-fd98ce80-1b6c-11eb-856b-d74022a08fb6.jpg)
+
 ## Main Page ('/')
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
 - Sign in
+
 # Specific View Detail
+
 ## Main Page Detail ('/')
 ![main_page_detail](https://user-images.githubusercontent.com/26518231/96969125-ee05fe00-154c-11eb-831b-0443059ef1d7.jpg)
 - Log in Alert Message
 - Sign in directs the user to /sign_in
 - Sign up directs the user to /sign_up
+
 ## Sign Up Page ('/sign_up')
 ![sign_up_page](https://user-images.githubusercontent.com/26518231/96969330-4dfca480-154d-11eb-9aa0-b1efcdbd00d8.jpg)
 - Sign up a user
 - Username, Password, Phone Number, Day of Birth required
 - After Register, asks the user whether they want to check their personality or not.
+
 ## Personality Check ('/personality_check')
 ![personality_check](https://user-images.githubusercontent.com/26518231/96969479-8a300500-154d-11eb-9781-90f4d418292f.jpg)
 - Personality check for recommendation service.
 - Yes submits data to server, No redirects user to just before step.(before click Next button)
+
 ## Sign In Page('/sign_in')
 ![sign_in_page](https://user-images.githubusercontent.com/26518231/96969695-b186d200-154d-11eb-84cd-81b44e5129d6.jpg)
 - Sign users in
 - Sign up redirects user to /sign_up
+
 ## Suggested Plan Page ('/plan')
 ![do_you_want_to_go_view](https://user-images.githubusercontent.com/26518231/96970256-5acdc800-154e-11eb-9ef4-e12cb6f1935f.jpg)
 - Create a new plan for the user
 - Shows budget, estimated travel time, number of reserved people, estimated travel distance
 - If the user clicks '예약하기', make reservations for them.
+
 ## Reservation Information Page ('/plan/reservation')
 ![taxi_information_view](https://user-images.githubusercontent.com/26518231/96970351-851f8580-154e-11eb-88be-553ccd86688c.jpg)
 - Show How long they should wait
 - If the user clicks '메인 화면으로 돌아가기', redirects the user to the main page.
+
 ## History List Page ('/plan/history')
 ![history_page](https://user-images.githubusercontent.com/26518231/96970241-56a1aa80-154e-11eb-8352-56336ca2c395.jpg)
 - Show user's travel history
 - If the user clicks '리뷰하기', redirects the user to /review without written form.
 - If the user already wrote a review, show '리뷰 수정하기' instead of '리뷰하기'
 - '리뷰 수정하기' redirects user to /review with the written form.
+
 ## Review Page ('/review')
 ![review_page](https://user-images.githubusercontent.com/26518231/96970233-53a6ba00-154e-11eb-89fd-811623682c9f.jpg)
 - Page which users can write their travel review
 - Users can upload images.
 - Users can rate the travel by stars(zero to five) and write a text review
 - If the user click '저장하기' redirects user to plan/history
+
 ## Suggestion List Page ('/suggest')
 ![suggestion_list_page](https://user-images.githubusercontent.com/26518231/96970245-57d2d780-154e-11eb-98d9-9a7a0d4734a6.jpg)
 - Page which users can suggest new places to the recommendation algorithm
 - If the user clicks 'New Suggest', redirects the user to the /suggest/create
 - If the user already wrote a review, show '추천 수정하기' of their previous suggestion. If a user clicks it, redirect the user to the appropriate /suggest/:id
+
 ## Create Suggestion Page ('/suggest/create')
 ![create_suggestion_page](https://user-images.githubusercontent.com/26518231/96970246-586b6e00-154e-11eb-9514-057e5f59d638.jpg)
 - Page which users can suggest new places
 - Users can upload images, text explanation, address, tags, and name of the place.
 - If the user click '추가하기', add the new place to database and redirects user to /suggest
+
 ## Modify Suggestion Page ('/suggest/:id')
 ![suggestion_modify_view](https://user-images.githubusercontent.com/26518231/96970338-7df87780-154e-11eb-86fa-b61599b96220.jpg)
 - User can modify their suggestion in this page
+
 # Planning
+
 ## Implementation Plan
 ![Implementation_plan_overview](https://user-images.githubusercontent.com/26518231/97113300-b6ee4300-172c-11eb-8490-f54d9883747c.jpg)
 
@@ -242,6 +264,7 @@ All of our components and modules are subject to Unit testing. We will use tools
 - Jest for Javascript Unit test
 - Enzyme for React Unit test
 - Django for Python Unit test
+
 ### Integration Testing
 Before Unit Testing is completed and we enter the Functional Testing stage, we will test all features on a page-by-page basis. We will cross-validate the functions other than the parts each of us is responsible for. For all the features implemented, we will ensure that the input from the front-end is properly processed in the back-end and shown back to the front end.
 - Jest for Javascript Integration test
