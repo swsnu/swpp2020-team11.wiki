@@ -156,7 +156,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
  &nbsp; | changeSuggestion(location: string, name: string, tag: list of string, description: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
 
 # Specific View Detail
-![Page_Link](https://user-images.githubusercontent.com/49562343/97585883-f7a3d000-1a3c-11eb-986e-e96a73566660.png)
+![ui-specification](https://user-images.githubusercontent.com/26518231/97769294-fd98ce80-1b6c-11eb-856b-d74022a08fb6.jpg)
 ## Main Page ('/')
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
 - Sign in
