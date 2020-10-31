@@ -155,11 +155,12 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
  &nbsp; | getSuggestionByID() | send request to backend, and get the user's specific suggestion | save the specific suggestion in redux
  &nbsp; | changeSuggestion(location: string, name: string, tag: list of string, description: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
 
-# Specific View Detail
+# View Relation
 ![ui-specification](https://user-images.githubusercontent.com/26518231/97769294-fd98ce80-1b6c-11eb-856b-d74022a08fb6.jpg)
 ## Main Page ('/')
 ![main_page](https://user-images.githubusercontent.com/26518231/96968668-44267180-154c-11eb-889c-099edad771e5.jpg)
 - Sign in
+# Specific View Detail
 ## Main Page Detail ('/')
 ![main_page_detail](https://user-images.githubusercontent.com/26518231/96969125-ee05fe00-154c-11eb-831b-0443059ef1d7.jpg)
 - Log in Alert Message
