@@ -211,7 +211,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
 - If the user already wrote a review, show '리뷰 수정하기' instead of '리뷰하기'
 - '리뷰 수정하기' redirects user to /review with the written form.
 
-## Review Page ('/review')
+## Review Page ('/review/:id')
 ![review_page](https://user-images.githubusercontent.com/26518231/96970233-53a6ba00-154e-11eb-89fd-811623682c9f.jpg)
 - Page which users can write their travel review
 - Users can upload images.
