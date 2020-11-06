@@ -147,8 +147,8 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
 ## Action
  Model | Action | Function | Effect
  --- | --- | --- | --- 
- **Account** | signUp(username: string, password: string) | send ID/Password to backend, and receive a result of signup | X
- &nbsp; | signIn(username: string, password: string) | send ID/Password to backend, and receive a result of signin | isLoggedIn is set true and save user_id
+ **Account** | signUp(email: string, password: string) | send Email/Password to backend, and receive a result of signup | X
+ &nbsp; | signIn(email: string, password: string) | send Email/Password to backend, and receive a result of signin | isLoggedIn is set true and save user
  &nbsp; | signOut() | send request to backend to signout | isLoggedIn is set false
  &nbsp; | makePersonality(result of personality check:list of int) | send the result of personality check to backend to calculate the user's OCEAN(NEO-PI) scale | X
  **Plan** | getPlan() | send request to backend, and get trip plans | save plans in redux
