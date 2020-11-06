@@ -132,7 +132,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
 ## Redux State
 - AccountReducer
   - isLoggedIn : set true if user is logged in
-  - user_id : user_id is user's backend id
+  - user : currently logged in user
 - Plan
   - plans : list of tuples for trip information (ex: location, transportation time&distance)
   - reservation : list of tuples for reservations(ex: taxi payment, waiting time for taxi)
@@ -144,7 +144,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
   - suggestions : save the list of the user's suggestions
   - suggestion_detail : save the user's specific suggestion
 
-## action
+## Action
  Model | Action | Function | Effect
  --- | --- | --- | --- 
  **Account** | signUp(username: string, password: string) | send ID/Password to backend, and receive a result of signup | X
