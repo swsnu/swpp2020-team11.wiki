@@ -46,7 +46,7 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
  &nbsp; | plan/reservation/ | Get item of information about taxi reservation|Create item of reservation for a specific plan|X|X
  &nbsp; | plan/history/ | Get item list of plan history |X|X|X
  **Review** | review/ | Get item list of review | Create New item for Review |X|X
- &nbsp; |review/:id/|Get item of Review|X|X|X
+ &nbsp; |review/:id/|Get item of Review|X| Modify item of Review |X
  **Suggestion** |suggest/|Get item list of suggestion history|Create New item of suggestion|X|X
  &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
 
