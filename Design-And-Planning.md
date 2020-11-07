@@ -138,7 +138,7 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
   - reservation : list of tuples for reservations(ex: taxi payment, waiting time for taxi)
   - history : list of previous plans
 - Review
-  - review_list : list of the reviews for previous plans
+  - review : list of the reviews for previous plans
   - review_detail : save the specific review
 - Suggestion
   - suggestions : save the list of the user's suggestions
