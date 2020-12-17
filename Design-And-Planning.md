@@ -48,8 +48,9 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
  &nbsp; | plan/history/ | Get item list of plan history |X|X|X
  &nbsp; | plan/review/ | Get item list of review | Create new item for review |X|X
  &nbsp; | plan/review/:id/| Get item of review |X| Modify item of review |X
- **Suggestion** |suggest/|Get item list of suggestion history|Create New item of suggestion|X|X
- &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
+ **Suggestion** | suggest/ | Get item list of suggestion history | Create new item of suggestion |X|X
+ &nbsp; | suggest/:id/ | Get item of Suggest |X| Update item of suggestion |X
+ &nbsp; | suggest/image_upload_presigned_url/ |X| Upload image to S3 storage |X|X
 
 # Front End Components
 ![frontend-components](https://user-images.githubusercontent.com/26518231/97084673-b46bea80-1653-11eb-82fa-12142c75f839.jpg)
