@@ -38,15 +38,16 @@ Rectangle stands for table schema. Attribute wrapped by brace means many-to-many
 # API
  Model | API | GET | POST | PUT | DELETE 
  --- | --- | --- | --- | --- | ---
- **User** |user/login/ |X|Log in user|X|X
- &nbsp; | user/logout/ | Log out user|X|X|X
- &nbsp; | user/personality/ | X | Set item of personality | X | X
- &nbsp; | user/ | Get Logged-in state | Create new user|X|X
- **Plan** | plan/ | Get item of Suggested Plan|X|X|X
- &nbsp; | plan/reservation/ | Get item of information about taxi reservation|Create item of reservation for a specific plan|X|X
+ **User** | user/ | Get Logged-in state | Create new user |X|X
+ &nbsp; | user/login/ |X| Log in user |X|X
+ &nbsp; | user/logout/ | Log out user |X|X|X
+ &nbsp; | user/personality_check/ | Get personality check questions | Calculate and save results of personality check |X|X
+ &nbsp; | user/token/ | Get token for CSRF |X|X|X
+ **Plan** | plan/ |X| Create a plan suggestion |X|X
+ &nbsp; | plan/reservation/ |X| Create item of reservation for a specific plan |X|X
  &nbsp; | plan/history/ | Get item list of plan history |X|X|X
- **Review** | review/ | Get item list of review | Create New item for Review |X|X
- &nbsp; |review/:id/|Get item of Review|X| Modify item of Review |X
+ &nbsp; | plan/review/ | Get item list of review | Create new item for review |X|X
+ &nbsp; | plan/review/:id/| Get item of review |X| Modify item of review |X
  **Suggestion** |suggest/|Get item list of suggestion history|Create New item of suggestion|X|X
  &nbsp; |suggest/:id/|Get item of Suggest|X|Update item of suggestion|X
 
