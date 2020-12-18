@@ -132,37 +132,42 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
 # Services
 
 ## Redux State
-- AccountReducer
+- Account
   - isLoggedIn : set true if user is logged in
   - user : currently logged in user
+  - popUpVisible : show popup for personality check
+  - personalityAnswer : answers for personality check
 - Plan
-  - plans : list of tuples for trip information (ex: location, transportation time&distance)
+  - plan : list of tuples for trip information (ex: location, transportation time&distance)
   - reservation : list of tuples for reservations(ex: taxi payment, waiting time for taxi)
   - history : list of previous plans
-- Review
   - review : list of the reviews for previous plans
-  - review_detail : save the specific review
-- Suggestion
-  - suggestions : save the list of the user's suggestions
-  - suggestion_detail : save the user's specific suggestion
+  - reviewDetail : save the specific review
+- Suggest
+  - suggest : save the list of the user's suggestions
+  - suggestDetail : save the user's specific suggestion
 
 ## Action
  Model | Action | Function | Effect
  --- | --- | --- | --- 
- **Account** | signUp(email: string, password: string) | send Email/Password to backend, and receive a result of signup | X
- &nbsp; | signIn(email: string, password: string) | send Email/Password to backend, and receive a result of signin | isLoggedIn is set true and save user
- &nbsp; | signOut() | send request to backend to signout | isLoggedIn is set false
- &nbsp; | makePersonality(result of personality check:list of int) | send the result of personality check to backend to calculate the user's OCEAN(NEO-PI) scale | X
- **Plan** | getPlan() | send request to backend, and get trip plans | save plans in redux
+ **Account** | signUp(email: string, nickname: string, password: string, phoneNumber: string) | send information for signup to backend, and receive a result of signup | isLoggedIn is set to true and save user
+ &nbsp; | signIn(email: string, password: string) | send Email/Password to backend, and receive a result of signin | isLoggedIn is set to  true and save user
+ &nbsp; | signOut() | send request to backend to signout | isLoggedIn is set to false, user is set to null
+ &nbsp; | checkAccount() | get logged-in user information when refresh page | X
+ &nbsp; | setPersonality(index: int, answer: int) | send the result of personality check to backend to calculate the user's OCEAN(NEO-PI) scale | X
+ **Plan** | getPlan(level: int, headCount: int, lat: float, long: float) | send request to backend, and get trip plans | save plans in redux
  &nbsp; | getReservation() | send request to backend, and get information of reservations | save reservation in redux
  &nbsp; | getHistory() | send request to backend, and get information of trip history | save history in redux
- **Review** | getReview() | send request to backend, and get the list of review | save the list of review in redux
- &nbsp; | makeReview(five-star: int, comment: string) | send the result of five-star rating and comment to backend to confirm new review | X
- &nbsp; | getReviewById() | send request to backend, and get a specific review | save the specific review in redux
- **Suggestion** | getSuggestion() | send request to backend, and get list of suggested locations | save the list of suggested locations in redux
- &nbsp; | makeSuggestion(location: string, name: string, tag: list of string, description: string) | send suggested location's information to backend, and the manager can see the information | X
- &nbsp; | getSuggestionByID() | send request to backend, and get the user's specific suggestion | save the specific suggestion in redux
- &nbsp; | changeSuggestion(location: string, name: string, tag: list of string, description: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
+ &nbsp; | getReview() | send request to backend, and get the list of review | save the list of review in redux
+ &nbsp; | makeReservation(location: string) | send request to backend, and make a reservation | X
+ &nbsp; | create/modifyReview(review: string) | send the review to backend to confirm new review | X
+ &nbsp; | getReviewDetail(id: int) | send request to backend, and get a specific review | save the specific review in redux
+ **Suggestion** | getSuggest() | send request to backend, and get list of suggested locations | save the list of suggested locations in redux
+ &nbsp; | getSuggestDetail(id: int) | send request to backend, and get the user's specific suggestion | save the specific suggestion in redux
+ &nbsp; | changeSuggestionDetail(key: stirng, value: string) | X | change the information of suggestion
+ &nbsp; | createSuggestionDetail(data: string) | send suggested location's information to backend, and the manager can see the information | X
+ &nbsp; | putSuggestionDetail(data: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
+ &nbsp; | clearSuggestionDetail() | X | clear selected suggestion
 
 # View Relation
 ![ui-specification](https://user-images.githubusercontent.com/26518231/97769907-f4f6c700-1b71-11eb-8498-bb441c342ac0.jpg)
