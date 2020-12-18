@@ -164,10 +164,10 @@ Solid lines stand for redirection page, and dotted lines means that popup will b
  &nbsp; | getReviewDetail(id: int) | send request to backend, and get a specific review | save the specific review in redux
  **Suggestion** | getSuggest() | send request to backend, and get list of suggested locations | save the list of suggested locations in redux
  &nbsp; | getSuggestDetail(id: int) | send request to backend, and get the user's specific suggestion | save the specific suggestion in redux
- &nbsp; | changeSuggestionDetail(key: stirng, value: string) | X | change the information of suggestion
+ &nbsp; | changeSuggestionDetail(key: stirng, value: string) | change the information of suggestion | change suggestDetail
  &nbsp; | createSuggestionDetail(data: string) | send suggested location's information to backend, and the manager can see the information | X
  &nbsp; | putSuggestionDetail(data: string) | send the changes of the suggestion to backend to change the information of the suggestion | X
- &nbsp; | clearSuggestionDetail() | X | clear selected suggestion
+ &nbsp; | clearSuggestionDetail() | clear selected suggestion | clear suggestDetail
 
 # View Relation
 ![ui-specification](https://user-images.githubusercontent.com/26518231/97769907-f4f6c700-1b71-11eb-8498-bb441c342ac0.jpg)
